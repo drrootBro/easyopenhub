@@ -1071,92 +1071,11 @@
   }
  },
  {
-  "slug": "kap",
-  "name": "Kap",
-  "repo": "wulkano/Kap",
-  "status": "priority",
-  "rank": 17,
-  "group": "Screen & Video",
-  "alternative_to": [
-   "Screen Studio",
-   "CleanShot X",
-   "Loom"
-  ],
-  "pitch": "Record your Mac screen easily from the menu bar.",
-  "category": "tool",
-  "platforms": [
-   "macOS"
-  ],
-  "official_url": "https://getkap.co",
-  "video": null,
-  "shot": null,
-  "license": "MIT",
-  "stars": 19427,
-  "difficulty": 1,
-  "tags": [
-   "video",
-   "mac",
-   "productivity"
-  ],
-  "en": {
-   "one_liner": "Record your Mac screen easily from the menu bar.",
-   "what": "Kap is a clean, open-source screen recorder for Mac. It lives in your menu bar so you can capture selected areas of your screen quickly. It also supports plugins to extend functionality.",
-   "for": "Mac users who need quick screen recordings.",
-   "skip": "Anyone on Windows or Linux.",
-   "steps": [
-    "Download Kap from getkap.co for your Mac.",
-    "Open Kap and click its menu bar icon.",
-    "Select your screen area and hit record."
-   ],
-   "note": "Only available for macOS.",
-   "faq": [
-    {
-     "q": "Is Kap free?",
-     "a": "Yes, Kap is completely free and open source under the MIT license, with no paid tiers or API keys needed."
-    },
-    {
-     "q": "Is Kap safe to download?",
-     "a": "It is open source (MIT license) with 19,427 GitHub stars, last updated 2024-11-12. Download only from the official link on this page, and scan the file before installing: see the safety checklist in our beginner guide."
-    },
-    {
-     "q": "Does Kap work on Windows or Linux?",
-     "a": "No, Kap is exclusively built for macOS and runs directly from the Mac menu bar."
-    }
-   ]
-  },
-  "zh": {
-   "one_liner": "在菜单栏快速录制 Mac 屏幕",
-   "what": "Kap 是一款专为 Mac 设计的开源屏幕录制工具。它常驻在屏幕顶部的菜单栏中，让你随手选取屏幕区域进行录像，操作非常直观。",
-   "for": "需要随时录制屏幕的 Mac 用户。",
-   "skip": "Windows 或 Linux 用户。",
-   "steps": [
-    "从官网 getkap.co 下载对应芯片的版本。",
-    "打开软件并点击顶部菜单栏的小图标。",
-    "框选要录制的屏幕区域并点击开始录制。"
-   ],
-   "note": "仅支持 macOS 系统。",
-   "faq": [
-    {
-     "q": "Kap 是免费的吗？",
-     "a": "是的，Kap 基于 MIT 协议开源，完全免费使用，无需购买订阅或配置 API 密钥。"
-    },
-    {
-     "q": "Kap 下载安全吗？",
-     "a": "它是开源项目（MIT 授权），GitHub 19,427 星，最近更新 2024-11-12。只从本页的官方链接下载，安装前先扫一遍，具体做法见新手指南里的“下载安全”一节。"
-    },
-    {
-     "q": "Kap 可以在 Windows 或 Linux 上使用吗？",
-     "a": "不可以，Kap 是一款专为 macOS 设计的软件，目前仅支持 Mac 系统并在菜单栏常驻运行。"
-    }
-   ]
-  }
- },
- {
   "slug": "cap",
   "name": "Cap",
   "repo": "CapSoftware/Cap",
   "status": "priority",
-  "rank": 18,
+  "rank": 17,
   "group": "Screen & Video",
   "alternative_to": [
    "Loom",
@@ -1209,7 +1128,7 @@
   "name": "OBS Studio",
   "repo": "obsproject/obs-studio",
   "status": "priority",
-  "rank": 19,
+  "rank": 18,
   "group": "Screen & Video",
   "alternative_to": [
    "Camtasia",
@@ -1296,7 +1215,7 @@
   "name": "Shotcut",
   "repo": "mltframework/shotcut",
   "status": "priority",
-  "rank": 20,
+  "rank": 19,
   "group": "Screen & Video",
   "alternative_to": [
    "Final Cut Pro",
@@ -1381,7 +1300,7 @@
   "name": "IINA",
   "repo": "iina/iina",
   "status": "priority",
-  "rank": 21,
+  "rank": 20,
   "group": "Screen & Video",
   "alternative_to": [
    "Infuse",
@@ -1461,7 +1380,7 @@
   "name": "Maccy",
   "repo": "p0deje/Maccy",
   "status": "priority",
-  "rank": 22,
+  "rank": 21,
   "group": "Productivity",
   "alternative_to": [
    "Paste",
@@ -1540,7 +1459,7 @@
   "name": "Handy",
   "repo": "cjpais/Handy",
   "status": "priority",
-  "rank": 23,
+  "rank": 22,
   "group": "Voice & Audio",
   "alternative_to": [
    "Wispr Flow",
@@ -1627,7 +1546,7 @@
   "name": "OpenWhispr",
   "repo": "OpenWhispr/openwhispr",
   "status": "priority",
-  "rank": 24,
+  "rank": 23,
   "group": "Voice & Audio",
   "alternative_to": [
    "Wispr Flow",
@@ -1709,7 +1628,7 @@
   "name": "FluidVoice",
   "repo": "altic-dev/FluidVoice",
   "status": "priority",
-  "rank": 25,
+  "rank": 24,
   "group": "Voice & Audio",
   "alternative_to": [
    "Superwhisper",
@@ -1789,7 +1708,7 @@
   "name": "Inkscape",
   "repo": "inkscape/inkscape",
   "status": "priority",
-  "rank": 26,
+  "rank": 25,
   "group": "Photo & Design",
   "alternative_to": [
    "Adobe Illustrator"
@@ -1841,7 +1760,7 @@
   "name": "darktable",
   "repo": "darktable-org/darktable",
   "status": "priority",
-  "rank": 27,
+  "rank": 26,
   "group": "Photo & Design",
   "alternative_to": [
    "Adobe Lightroom",
@@ -1894,7 +1813,7 @@
   "name": "Joplin",
   "repo": "laurent22/joplin",
   "status": "priority",
-  "rank": 28,
+  "rank": 27,
   "group": "Productivity",
   "alternative_to": [
    "Evernote",
@@ -1982,7 +1901,7 @@
   "name": "Zotero",
   "repo": "zotero/zotero",
   "status": "priority",
-  "rank": 29,
+  "rank": 28,
   "group": "Productivity",
   "alternative_to": [
    "EndNote",
@@ -2067,7 +1986,7 @@
   "name": "Flameshot",
   "repo": "flameshot-org/flameshot",
   "status": "priority",
-  "rank": 30,
+  "rank": 29,
   "group": "Screen & Video",
   "alternative_to": [
    "CleanShot X",
@@ -2149,7 +2068,7 @@
   "name": "draw.io Desktop",
   "repo": "jgraph/drawio-desktop",
   "status": "priority",
-  "rank": 31,
+  "rank": 30,
   "group": "Productivity",
   "alternative_to": [
    "Microsoft Visio",
@@ -2231,7 +2150,7 @@
   "name": "Syncthing",
   "repo": "syncthing/syncthing",
   "status": "priority",
-  "rank": 32,
+  "rank": 31,
   "group": "Utilities",
   "alternative_to": [
    "Dropbox",
@@ -2313,7 +2232,7 @@
   "name": "Super Productivity",
   "repo": "super-productivity/super-productivity",
   "status": "priority",
-  "rank": 33,
+  "rank": 32,
   "group": "Productivity",
   "alternative_to": [
    "Todoist",
@@ -2399,7 +2318,7 @@
   "name": "Meetily",
   "repo": "Zackriya-Solutions/meetily",
   "status": "priority",
-  "rank": 34,
+  "rank": 33,
   "group": "Voice & Audio",
   "alternative_to": [
    "Otter.ai",
@@ -2481,7 +2400,7 @@
   "name": "anarlog",
   "repo": "fastrepl/anarlog",
   "status": "priority",
-  "rank": 35,
+  "rank": 34,
   "group": "Voice & Audio",
   "alternative_to": [
    "Granola",
@@ -2561,90 +2480,11 @@
   }
  },
  {
-  "slug": "diffusionbee-stable-diffusion-ui",
-  "name": "Diffusion Bee",
-  "repo": "divamgupta/diffusionbee-stable-diffusion-ui",
-  "status": "priority",
-  "rank": 36,
-  "group": "AI",
-  "alternative_to": [
-   "Midjourney"
-  ],
-  "pitch": "Run Stable Diffusion image generation locally on your Mac",
-  "category": "ai",
-  "platforms": [
-   "macOS"
-  ],
-  "official_url": "https://diffusionbee.com",
-  "video": null,
-  "shot": "shots/diffusionbee-stable-diffusion-ui.webp",
-  "license": "AGPL-3.0",
-  "stars": 13590,
-  "difficulty": 1,
-  "tags": [
-   "image",
-   "local-ai",
-   "mac"
-  ],
-  "en": {
-   "one_liner": "Run Stable Diffusion image generation locally on your Mac",
-   "what": "It is a desktop app for generating and editing AI images on Mac computers. It runs completely offline on your own hardware without uploading data to the cloud. You can create images from text, edit existing pictures, upscale quality, and swap models.",
-   "for": "Mac users who want simple, private AI image generation",
-   "skip": "Anyone using Windows, Linux, or cloud-only AI generators",
-   "steps": [
-    "Download the installer from the website",
-    "Open the app and pick a model",
-    "Type your prompt and click generate"
-   ],
-   "note": "Requires macOS 12.3.1+ for Intel or macOS 11.0.0+ for Apple Silicon.",
-   "faq": [
-    {
-     "q": "Is Diffusion Bee free?",
-     "a": "Yes, Diffusion Bee is completely free and open source under the AGPL-3.0 license, requiring no subscriptions or paid API keys."
-    },
-    {
-     "q": "Is Diffusion Bee safe to download?",
-     "a": "It is open source (AGPL-3.0 license) with 13,590 GitHub stars, last updated 2024-10-30. Download only from the official link on this page, and scan the file before installing: see the safety checklist in our beginner guide."
-    },
-    {
-     "q": "Does Diffusion Bee work offline?",
-     "a": "Yes, it runs completely offline directly on your Mac hardware without uploading any of your prompts or images to the cloud."
-    }
-   ]
-  },
-  "zh": {
-   "one_liner": "在 Mac 本地一键运行的 AI 绘图工具",
-   "what": "这是一个专为 Mac 设计的 AI 绘图桌面软件，支持一键安装使用。所有生成过程完全在你的本地电脑运行，无需联网上传数据。它支持文生图、图生图、局部重绘以及图片放大等功能。",
-   "for": "想在 Mac 上简单私密玩 AI 绘画的人",
-   "skip": "Windows、Linux 用户或更习惯在线画图的人",
-   "steps": [
-    "从官网下载安装包并打开",
-    "在应用内选择或下载模型",
-    "输入画面提示词并点击生成"
-   ],
-   "note": "仅限 Mac，Intel 需 macOS 12.3.1 以上，M 系列需 11.0.0 以上。",
-   "faq": [
-    {
-     "q": "Diffusion Bee 是免费的吗？",
-     "a": "是的，Diffusion Bee 完全免费且开源（采用 AGPL-3.0 协议），无需购买 API 密钥或订阅。"
-    },
-    {
-     "q": "Diffusion Bee 下载安全吗？",
-     "a": "它是开源项目（AGPL-3.0 授权），GitHub 13,590 星，最近更新 2024-10-30。只从本页的官方链接下载，安装前先扫一遍，具体做法见新手指南里的“下载安全”一节。"
-    },
-    {
-     "q": "Diffusion Bee 可以完全离线使用吗？",
-     "a": "可以，所有模型和图像生成都在你本地的 Mac 硬件上运行，无需联网，也不会将数据上传到云端。"
-    }
-   ]
-  }
- },
- {
   "slug": "filee",
   "name": "Filee",
   "repo": "KnifeLemon/Filee",
   "status": "priority",
-  "rank": 37,
+  "rank": 35,
   "group": "Utilities",
   "alternative_to": [
    "Permute",
@@ -2726,7 +2566,7 @@
   "name": "Voicebox",
   "repo": "jamiepine/voicebox",
   "status": "priority",
-  "rank": 38,
+  "rank": 36,
   "group": "Voice & Audio",
   "alternative_to": [
    "ElevenLabs",
@@ -2808,7 +2648,7 @@
   "name": "VoiceStudio",
   "repo": "debpalash/VoiceStudio",
   "status": "priority",
-  "rank": 39,
+  "rank": 37,
   "group": "Voice & Audio",
   "alternative_to": [
    "ElevenLabs"
@@ -2891,7 +2731,7 @@
   "name": "Cherry Studio",
   "repo": "CherryHQ/cherry-studio",
   "status": "priority",
-  "rank": 40,
+  "rank": 38,
   "group": "AI",
   "alternative_to": [
    "ChatGPT Plus",
@@ -2971,96 +2811,11 @@
   }
  },
  {
-  "slug": "nextchat",
-  "name": "NextChat",
-  "repo": "ChatGPTNextWeb/NextChat",
-  "status": "priority",
-  "rank": 41,
-  "group": "AI",
-  "alternative_to": [
-   "ChatGPT Plus",
-   "Claude Pro"
-  ],
-  "pitch": "Cross-platform AI chat app supporting multiple model providers",
-  "category": "ai",
-  "platforms": [
-   "Windows",
-   "macOS",
-   "Linux",
-   "iOS",
-   "Android",
-   "Web"
-  ],
-  "official_url": "https://nextchat.club",
-  "video": null,
-  "shot": "shots/nextchat.webp",
-  "license": "MIT",
-  "stars": 88960,
-  "difficulty": 1,
-  "tags": [
-   "chat",
-   "productivity",
-   "mac"
-  ],
-  "en": {
-   "one_liner": "Cross-platform AI chat app supporting multiple model providers",
-   "what": "NextChat is a fast and lightweight chat client for AI models like GPT-4, Claude, Gemini, and DeepSeek. You can use it as a web app, download desktop and mobile apps, or self-host your own copy. All your conversation data is stored locally on your device.",
-   "for": "Anyone wanting a clean interface for various AI models",
-   "skip": "People who already use standard official ChatGPT apps happily",
-   "steps": [
-    "Visit nextchat.club or install the desktop app",
-    "Add your own API key in settings",
-    "Start chatting with your selected model"
-   ],
-   "note": "Requires your own AI model API key or service subscription",
-   "faq": [
-    {
-     "q": "Is NextChat free?",
-     "a": "Yes, NextChat is free and open-source under the MIT license, but you must provide your own API key to chat with AI models."
-    },
-    {
-     "q": "Is NextChat safe to download?",
-     "a": "It is open source (MIT license) with 88,960 GitHub stars, last updated 2026-10-20. Download only from the official link on this page, and scan the file before installing: see the safety checklist in our beginner guide."
-    },
-    {
-     "q": "Where are my chat conversations stored?",
-     "a": "All your conversation history and settings are stored locally on your own device for privacy."
-    }
-   ]
-  },
-  "zh": {
-   "one_liner": "支持多模型的跨平台私人AI聊天客户端",
-   "what": "NextChat 是一个轻量快速的 AI 对话工具，支持 GPT-4、Claude、Gemini 和 DeepSeek 等多种模型。它提供网页版、手机端与电脑客户端，也支持一键免费私有化部署。聊天记录全部保存在本地设备上，保护个人隐私。",
-   "for": "想在一个界面使用多家AI模型的人",
-   "skip": "只用官方 ChatGPT 网页且不需要切换模型的人",
-   "steps": [
-    "打开 nextchat.club 或下载客户端",
-    "在设置中填入你的模型 API Key",
-    "选择模型直接开始提问"
-   ],
-   "note": "需要自备大模型 API Key 或购买相关接口额度",
-   "faq": [
-    {
-     "q": "NextChat 是免费的吗？",
-     "a": "是的，NextChat 基于 MIT 协议开源且完全免费，但使用时需要自备大模型的 API Key。"
-    },
-    {
-     "q": "NextChat 下载安全吗？",
-     "a": "它是开源项目（MIT 授权），GitHub 88,960 星，最近更新 2026-10-20。只从本页的官方链接下载，安装前先扫一遍，具体做法见新手指南里的“下载安全”一节。"
-    },
-    {
-     "q": "我的聊天记录保存在哪里？",
-     "a": "所有的对话记录和设置均保存在你的本地设备中，不会上传到第三方服务器。"
-    }
-   ]
-  }
- },
- {
   "slug": "anything-llm",
   "name": "AnythingLLM",
   "repo": "Mintplex-Labs/anything-llm",
   "status": "priority",
-  "rank": 42,
+  "rank": 39,
   "group": "AI",
   "alternative_to": [
    "ChatGPT Plus",
@@ -3143,7 +2898,7 @@
   "name": "Palmier Pro",
   "repo": "palmier-io/palmier-pro",
   "status": "priority",
-  "rank": 43,
+  "rank": 40,
   "group": "Screen & Video",
   "alternative_to": [
    "Final Cut Pro",
@@ -3223,7 +2978,7 @@
   "name": "AutoClip",
   "repo": "zhouxiaoka/autoclip",
   "status": "priority",
-  "rank": 44,
+  "rank": 41,
   "group": "Screen & Video",
   "alternative_to": [
    "Opus Clip"
@@ -3304,7 +3059,7 @@
   "name": "Abogen",
   "repo": "denizsafak/abogen",
   "status": "priority",
-  "rank": 45,
+  "rank": 42,
   "group": "Voice & Audio",
   "alternative_to": [
    "Speechify",
@@ -3386,7 +3141,7 @@
   "name": "ebook2audiobook",
   "repo": "DrewThomasson/ebook2audiobook",
   "status": "priority",
-  "rank": 46,
+  "rank": 43,
   "group": "Voice & Audio",
   "alternative_to": [
    "Speechify",
@@ -3468,7 +3223,7 @@
   "name": "Noi",
   "repo": "lencx/Noi",
   "status": "priority",
-  "rank": 47,
+  "rank": 44,
   "group": "AI",
   "alternative_to": [
    "ChatGPT Plus",
@@ -3550,7 +3305,7 @@
   "name": "Khoj",
   "repo": "khoj-ai/khoj",
   "status": "priority",
-  "rank": 48,
+  "rank": 45,
   "group": "AI",
   "alternative_to": [
    "Notion AI",
@@ -3635,7 +3390,7 @@
   "name": "ComfyUI",
   "repo": "Comfy-Org/ComfyUI",
   "status": "priority",
-  "rank": 49,
+  "rank": 46,
   "group": "AI",
   "alternative_to": [
    "Midjourney",
@@ -3717,7 +3472,7 @@
   "name": "Generative AI for Krita",
   "repo": "Acly/krita-ai-diffusion",
   "status": "priority",
-  "rank": 50,
+  "rank": 47,
   "group": "AI",
   "alternative_to": [
    "Photoshop Generative Fill"
@@ -3797,7 +3552,7 @@
   "name": "Stability Matrix",
   "repo": "LykosAI/StabilityMatrix",
   "status": "priority",
-  "rank": 51,
+  "rank": 48,
   "group": "AI",
   "alternative_to": [
    "Midjourney"
@@ -3878,7 +3633,7 @@
   "name": "SurfSense",
   "repo": "MODSetter/SurfSense",
   "status": "priority",
-  "rank": 52,
+  "rank": 49,
   "group": "AI",
   "alternative_to": [
    "NotebookLM"
@@ -3959,7 +3714,7 @@
   "name": "Banana Slides",
   "repo": "Anionex/banana-slides",
   "status": "priority",
-  "rank": 53,
+  "rank": 50,
   "group": "AI",
   "alternative_to": [
    "Gamma"
@@ -4040,7 +3795,7 @@
   "name": "PPT Master",
   "repo": "hugohe3/ppt-master",
   "status": "priority",
-  "rank": 54,
+  "rank": 51,
   "group": "AI",
   "alternative_to": [
    "Gamma",
@@ -4121,7 +3876,7 @@
   "name": "pyVideoTrans",
   "repo": "jianchang512/pyvideotrans",
   "status": "priority",
-  "rank": 55,
+  "rank": 52,
   "group": "Screen & Video",
   "alternative_to": [
    "HeyGen",
@@ -4203,7 +3958,7 @@
   "name": "FunClip",
   "repo": "modelscope/FunClip",
   "status": "priority",
-  "rank": 56,
+  "rank": 53,
   "group": "Screen & Video",
   "alternative_to": [
    "Descript"
@@ -4285,7 +4040,7 @@
   "name": "LobsterAI",
   "repo": "netease-youdao/LobsterAI",
   "status": "priority",
-  "rank": 57,
+  "rank": 54,
   "group": "AI",
   "alternative_to": [
    "Microsoft Copilot"
@@ -4365,7 +4120,7 @@
   "name": "BrowserOS neo",
   "repo": "browseros-ai/BrowserOS",
   "status": "priority",
-  "rank": 58,
+  "rank": 55,
   "group": "AI",
   "alternative_to": [
    "Perplexity Comet"
@@ -4445,7 +4200,7 @@
   "name": "BentoPDF",
   "repo": "alam00000/bentopdf",
   "status": "priority",
-  "rank": 59,
+  "rank": 56,
   "group": "Utilities",
   "alternative_to": [
    "Adobe Acrobat",
@@ -4525,7 +4280,7 @@
   "name": "Excalidraw",
   "repo": "excalidraw/excalidraw",
   "status": "priority",
-  "rank": 60,
+  "rank": 57,
   "group": "Productivity",
   "alternative_to": [
    "Miro",
@@ -4605,7 +4360,7 @@
   "name": "uBlock Origin",
   "repo": "gorhill/uBlock",
   "status": "priority",
-  "rank": 61,
+  "rank": 58,
   "group": "Utilities",
   "alternative_to": [
    "AdGuard",
@@ -4685,7 +4440,7 @@
   "name": "scrcpy",
   "repo": "Genymobile/scrcpy",
   "status": "priority",
-  "rank": 62,
+  "rank": 59,
   "group": "Utilities",
   "alternative_to": [
    "Vysor"
@@ -5073,6 +4828,91 @@
     {
      "q": "Stirling PDF 支持离线使用吗？",
      "a": "支持，使用 Docker 或服务器本地部署后，所有 PDF 处理均在您自己的设备上完成，无需联网上传文件给任何第三方。"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "nextchat",
+  "name": "NextChat",
+  "repo": "ChatGPTNextWeb/NextChat",
+  "status": "keep",
+  "rank": null,
+  "group": "AI",
+  "alternative_to": [
+   "ChatGPT Plus",
+   "Claude Pro"
+  ],
+  "pitch": "Cross-platform AI chat app supporting multiple model providers",
+  "category": "ai",
+  "platforms": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "official_url": "https://nextchat.club",
+  "video": null,
+  "shot": "shots/nextchat.webp",
+  "license": "MIT",
+  "stars": 88960,
+  "difficulty": 1,
+  "tags": [
+   "chat",
+   "productivity",
+   "mac"
+  ],
+  "en": {
+   "one_liner": "Cross-platform AI chat app supporting multiple model providers",
+   "what": "NextChat is a fast and lightweight chat client for AI models like GPT-4, Claude, Gemini, and DeepSeek. You can use it as a web app, download desktop and mobile apps, or self-host your own copy. All your conversation data is stored locally on your device.",
+   "for": "Anyone wanting a clean interface for various AI models",
+   "skip": "People who already use standard official ChatGPT apps happily",
+   "steps": [
+    "Visit nextchat.club or install the desktop app",
+    "Add your own API key in settings",
+    "Start chatting with your selected model"
+   ],
+   "note": "Requires your own AI model API key or service subscription",
+   "faq": [
+    {
+     "q": "Is NextChat free?",
+     "a": "Yes, NextChat is free and open-source under the MIT license, but you must provide your own API key to chat with AI models."
+    },
+    {
+     "q": "Is NextChat safe to download?",
+     "a": "It is open source (MIT license) with 88,960 GitHub stars, last updated 2026-10-20. Download only from the official link on this page, and scan the file before installing: see the safety checklist in our beginner guide."
+    },
+    {
+     "q": "Where are my chat conversations stored?",
+     "a": "All your conversation history and settings are stored locally on your own device for privacy."
+    }
+   ]
+  },
+  "zh": {
+   "one_liner": "支持多模型的跨平台私人AI聊天客户端",
+   "what": "NextChat 是一个轻量快速的 AI 对话工具，支持 GPT-4、Claude、Gemini 和 DeepSeek 等多种模型。它提供网页版、手机端与电脑客户端，也支持一键免费私有化部署。聊天记录全部保存在本地设备上，保护个人隐私。",
+   "for": "想在一个界面使用多家AI模型的人",
+   "skip": "只用官方 ChatGPT 网页且不需要切换模型的人",
+   "steps": [
+    "打开 nextchat.club 或下载客户端",
+    "在设置中填入你的模型 API Key",
+    "选择模型直接开始提问"
+   ],
+   "note": "需要自备大模型 API Key 或购买相关接口额度",
+   "faq": [
+    {
+     "q": "NextChat 是免费的吗？",
+     "a": "是的，NextChat 基于 MIT 协议开源且完全免费，但使用时需要自备大模型的 API Key。"
+    },
+    {
+     "q": "NextChat 下载安全吗？",
+     "a": "它是开源项目（MIT 授权），GitHub 88,960 星，最近更新 2026-10-20。只从本页的官方链接下载，安装前先扫一遍，具体做法见新手指南里的“下载安全”一节。"
+    },
+    {
+     "q": "我的聊天记录保存在哪里？",
+     "a": "所有的对话记录和设置均保存在你的本地设备中，不会上传到第三方服务器。"
     }
    ]
   }
@@ -6281,6 +6121,87 @@
   }
  },
  {
+  "slug": "kap",
+  "name": "Kap",
+  "repo": "wulkano/Kap",
+  "status": "keep",
+  "rank": null,
+  "group": "Screen & Video",
+  "alternative_to": [
+   "Screen Studio",
+   "CleanShot X",
+   "Loom"
+  ],
+  "pitch": "Record your Mac screen easily from the menu bar.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://getkap.co",
+  "video": null,
+  "shot": null,
+  "license": "MIT",
+  "stars": 19427,
+  "difficulty": 1,
+  "tags": [
+   "video",
+   "mac",
+   "productivity"
+  ],
+  "en": {
+   "one_liner": "Record your Mac screen easily from the menu bar.",
+   "what": "Kap is a clean, open-source screen recorder for Mac. It lives in your menu bar so you can capture selected areas of your screen quickly. It also supports plugins to extend functionality.",
+   "for": "Mac users who need quick screen recordings.",
+   "skip": "Anyone on Windows or Linux.",
+   "steps": [
+    "Download Kap from getkap.co for your Mac.",
+    "Open Kap and click its menu bar icon.",
+    "Select your screen area and hit record."
+   ],
+   "note": "Only available for macOS.",
+   "faq": [
+    {
+     "q": "Is Kap free?",
+     "a": "Yes, Kap is completely free and open source under the MIT license, with no paid tiers or API keys needed."
+    },
+    {
+     "q": "Is Kap safe to download?",
+     "a": "It is open source (MIT license) with 19,427 GitHub stars, last updated 2024-11-12. Download only from the official link on this page, and scan the file before installing: see the safety checklist in our beginner guide."
+    },
+    {
+     "q": "Does Kap work on Windows or Linux?",
+     "a": "No, Kap is exclusively built for macOS and runs directly from the Mac menu bar."
+    }
+   ]
+  },
+  "zh": {
+   "one_liner": "在菜单栏快速录制 Mac 屏幕",
+   "what": "Kap 是一款专为 Mac 设计的开源屏幕录制工具。它常驻在屏幕顶部的菜单栏中，让你随手选取屏幕区域进行录像，操作非常直观。",
+   "for": "需要随时录制屏幕的 Mac 用户。",
+   "skip": "Windows 或 Linux 用户。",
+   "steps": [
+    "从官网 getkap.co 下载对应芯片的版本。",
+    "打开软件并点击顶部菜单栏的小图标。",
+    "框选要录制的屏幕区域并点击开始录制。"
+   ],
+   "note": "仅支持 macOS 系统。",
+   "faq": [
+    {
+     "q": "Kap 是免费的吗？",
+     "a": "是的，Kap 基于 MIT 协议开源，完全免费使用，无需购买订阅或配置 API 密钥。"
+    },
+    {
+     "q": "Kap 下载安全吗？",
+     "a": "它是开源项目（MIT 授权），GitHub 19,427 星，最近更新 2024-11-12。只从本页的官方链接下载，安装前先扫一遍，具体做法见新手指南里的“下载安全”一节。"
+    },
+    {
+     "q": "Kap 可以在 Windows 或 Linux 上使用吗？",
+     "a": "不可以，Kap 是一款专为 macOS 设计的软件，目前仅支持 Mac 系统并在菜单栏常驻运行。"
+    }
+   ]
+  }
+ },
+ {
   "slug": "lichess-lila",
   "name": "Lichess",
   "repo": "lichess-org/lila",
@@ -6757,6 +6678,85 @@
     {
      "q": "Luanti 支持安装模组和自定义游戏吗？",
      "a": "支持，Luanti 内置了 ContentDB 平台，玩家可以直接在游戏内浏览并一键安装社区制作的模组、材质包和独立子游戏。"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "diffusionbee-stable-diffusion-ui",
+  "name": "Diffusion Bee",
+  "repo": "divamgupta/diffusionbee-stable-diffusion-ui",
+  "status": "keep",
+  "rank": null,
+  "group": "AI",
+  "alternative_to": [
+   "Midjourney"
+  ],
+  "pitch": "Run Stable Diffusion image generation locally on your Mac",
+  "category": "ai",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://diffusionbee.com",
+  "video": null,
+  "shot": "shots/diffusionbee-stable-diffusion-ui.webp",
+  "license": "AGPL-3.0",
+  "stars": 13590,
+  "difficulty": 1,
+  "tags": [
+   "image",
+   "local-ai",
+   "mac"
+  ],
+  "en": {
+   "one_liner": "Run Stable Diffusion image generation locally on your Mac",
+   "what": "It is a desktop app for generating and editing AI images on Mac computers. It runs completely offline on your own hardware without uploading data to the cloud. You can create images from text, edit existing pictures, upscale quality, and swap models.",
+   "for": "Mac users who want simple, private AI image generation",
+   "skip": "Anyone using Windows, Linux, or cloud-only AI generators",
+   "steps": [
+    "Download the installer from the website",
+    "Open the app and pick a model",
+    "Type your prompt and click generate"
+   ],
+   "note": "Requires macOS 12.3.1+ for Intel or macOS 11.0.0+ for Apple Silicon.",
+   "faq": [
+    {
+     "q": "Is Diffusion Bee free?",
+     "a": "Yes, Diffusion Bee is completely free and open source under the AGPL-3.0 license, requiring no subscriptions or paid API keys."
+    },
+    {
+     "q": "Is Diffusion Bee safe to download?",
+     "a": "It is open source (AGPL-3.0 license) with 13,590 GitHub stars, last updated 2024-10-30. Download only from the official link on this page, and scan the file before installing: see the safety checklist in our beginner guide."
+    },
+    {
+     "q": "Does Diffusion Bee work offline?",
+     "a": "Yes, it runs completely offline directly on your Mac hardware without uploading any of your prompts or images to the cloud."
+    }
+   ]
+  },
+  "zh": {
+   "one_liner": "在 Mac 本地一键运行的 AI 绘图工具",
+   "what": "这是一个专为 Mac 设计的 AI 绘图桌面软件，支持一键安装使用。所有生成过程完全在你的本地电脑运行，无需联网上传数据。它支持文生图、图生图、局部重绘以及图片放大等功能。",
+   "for": "想在 Mac 上简单私密玩 AI 绘画的人",
+   "skip": "Windows、Linux 用户或更习惯在线画图的人",
+   "steps": [
+    "从官网下载安装包并打开",
+    "在应用内选择或下载模型",
+    "输入画面提示词并点击生成"
+   ],
+   "note": "仅限 Mac，Intel 需 macOS 12.3.1 以上，M 系列需 11.0.0 以上。",
+   "faq": [
+    {
+     "q": "Diffusion Bee 是免费的吗？",
+     "a": "是的，Diffusion Bee 完全免费且开源（采用 AGPL-3.0 协议），无需购买 API 密钥或订阅。"
+    },
+    {
+     "q": "Diffusion Bee 下载安全吗？",
+     "a": "它是开源项目（AGPL-3.0 授权），GitHub 13,590 星，最近更新 2024-10-30。只从本页的官方链接下载，安装前先扫一遍，具体做法见新手指南里的“下载安全”一节。"
+    },
+    {
+     "q": "Diffusion Bee 可以完全离线使用吗？",
+     "a": "可以，所有模型和图像生成都在你本地的 Mac 硬件上运行，无需联网，也不会将数据上传到云端。"
     }
    ]
   }
