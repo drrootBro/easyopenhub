@@ -52,25 +52,10 @@
   ]
  },
  "Augani/openreel-video": {
-  "version": "v1.2.1",
-  "updated_at": "2026-11-28",
-  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v1.2.1",
-  "downloads": [
-   {
-    "arch": "apple_silicon",
-    "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v1.2.1/OpenReel-1.2.1-arm64.dmg",
-    "file": "OpenReel-1.2.1-arm64.dmg",
-    "size_mb": 166.7
-   },
-   {
-    "arch": "intel",
-    "label": "Download for Intel Mac",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v1.2.1/OpenReel-1.2.1-x64.dmg",
-    "file": "OpenReel-1.2.1-x64.dmg",
-    "size_mb": 173.5
-   }
-  ]
+  "version": "desktop-dependencies-ffmpeg-7.1",
+  "updated_at": "2026-11-29",
+  "release_url": "https://github.com/Augani/openreel-video/releases/tag/desktop-dependencies-ffmpeg-7.1",
+  "downloads": []
  },
  "CapSoftware/Cap": {
   "version": "cap-v0.6.3",
@@ -133,9 +118,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.11.25",
-  "updated_at": "2026-11-24",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.11.25",
+  "version": "v26.11.30",
+  "updated_at": "2026-11-29",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.11.30",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -533,16 +518,16 @@
   "downloads": []
  },
  "iina/iina": {
-  "version": "v1.5.1",
-  "updated_at": "2026-11-06",
-  "release_url": "https://github.com/iina/iina/releases/tag/v1.5.1",
+  "version": "v1.5.2",
+  "updated_at": "2026-11-29",
+  "release_url": "https://github.com/iina/iina/releases/tag/v1.5.2",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/iina/iina/releases/download/v1.5.1/IINA.v1.5.1.dmg",
-    "file": "IINA.v1.5.1.dmg",
-    "size_mb": 107.9
+    "url": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+    "file": "IINA.v1.5.2.dmg",
+    "size_mb": 107.2
    }
   ]
  },
@@ -616,9 +601,9 @@
   ]
  },
  "jianchang512/pyvideotrans": {
-  "version": "v4.19",
-  "updated_at": "2026-11-17",
-  "release_url": "https://github.com/jianchang512/pyvideotrans/releases/tag/v4.19",
+  "version": "v4.20",
+  "updated_at": "2026-11-29",
+  "release_url": "https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20",
   "downloads": []
  },
  "keepassxreboot/keepassxc": {
