@@ -52,10 +52,25 @@
   ]
  },
  "Augani/openreel-video": {
-  "version": "desktop-dependencies-ffmpeg-7.1",
-  "updated_at": "2026-11-29",
-  "release_url": "https://github.com/Augani/openreel-video/releases/tag/desktop-dependencies-ffmpeg-7.1",
-  "downloads": []
+  "version": "v1.2.5",
+  "updated_at": "2026-11-30",
+  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v1.2.5",
+  "downloads": [
+   {
+    "arch": "apple_silicon",
+    "label": "Download for Apple Silicon (M1–M4)",
+    "url": "https://github.com/Augani/openreel-video/releases/download/v1.2.5/OpenReel-1.2.5-arm64.dmg",
+    "file": "OpenReel-1.2.5-arm64.dmg",
+    "size_mb": 189.4
+   },
+   {
+    "arch": "intel",
+    "label": "Download for Intel Mac",
+    "url": "https://github.com/Augani/openreel-video/releases/download/v1.2.5/OpenReel-1.2.5-x64.dmg",
+    "file": "OpenReel-1.2.5-x64.dmg",
+    "size_mb": 196.5
+   }
+  ]
  },
  "CapSoftware/Cap": {
   "version": "cap-v0.6.3",
@@ -965,16 +980,16 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.6.3",
-  "updated_at": "2026-11-28",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.3",
+  "version": "v1.6.4",
+  "updated_at": "2026-11-29",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.4",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.3/AutoClip.Desktop_1.6.3_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.6.3_aarch64.dmg",
-    "size_mb": 330.9
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.4/AutoClip.Desktop_1.6.4_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.6.4_aarch64.dmg",
+    "size_mb": 337.5
    }
   ]
  },
