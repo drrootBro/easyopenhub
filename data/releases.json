@@ -500,9 +500,9 @@
   "downloads": []
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.6",
-  "updated_at": "2026-12-01",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.6",
+  "version": "desktop_v2.0.7",
+  "updated_at": "2026-12-03",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.7",
   "downloads": []
  },
  "flameshot-org/flameshot": {
@@ -553,23 +553,23 @@
   "downloads": []
  },
  "jamiepine/voicebox": {
-  "version": "v0.7.0",
-  "updated_at": "2026-12-01",
-  "release_url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.0",
+  "version": "v0.7.1",
+  "updated_at": "2026-12-02",
+  "release_url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.0/Voicebox_0.7.0_aarch64.dmg",
-    "file": "Voicebox_0.7.0_aarch64.dmg",
-    "size_mb": 621.7
+    "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_aarch64.dmg",
+    "file": "Voicebox_0.7.1_aarch64.dmg",
+    "size_mb": 622.2
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.0/Voicebox_0.7.0_x64.dmg",
-    "file": "Voicebox_0.7.0_x64.dmg",
-    "size_mb": 566.0
+    "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64.dmg",
+    "file": "Voicebox_0.7.1_x64.dmg",
+    "size_mb": 566.4
    }
   ]
  },
@@ -588,30 +588,30 @@
   ]
  },
  "jgraph/drawio-desktop": {
-  "version": "v32.7.4",
-  "updated_at": "2026-11-17",
-  "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.7.4",
+  "version": "v32.8.0",
+  "updated_at": "2026-12-03",
+  "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.0",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-universal-32.7.4.dmg",
-    "file": "draw.io-universal-32.7.4.dmg",
-    "size_mb": 248.7
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg",
+    "file": "draw.io-universal-32.8.0.dmg",
+    "size_mb": 254.2
    },
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4.dmg",
-    "file": "draw.io-arm64-32.7.4.dmg",
-    "size_mb": 151.6
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg",
+    "file": "draw.io-arm64-32.8.0.dmg",
+    "size_mb": 157.0
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-x64-32.7.4.dmg",
-    "file": "draw.io-x64-32.7.4.dmg",
-    "size_mb": 158.1
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.dmg",
+    "file": "draw.io-x64-32.8.0.dmg",
+    "size_mb": 163.8
    }
   ]
  },
