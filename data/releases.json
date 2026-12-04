@@ -503,7 +503,22 @@
   "version": "desktop_v2.0.7",
   "updated_at": "2026-12-03",
   "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.7",
-  "downloads": []
+  "downloads": [
+   {
+    "arch": "apple_silicon",
+    "label": "Download for Apple Silicon (M1–M4)",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.7/anarlog-macos-aarch64.dmg",
+    "file": "anarlog-macos-aarch64.dmg",
+    "size_mb": 177.0
+   },
+   {
+    "arch": "intel",
+    "label": "Download for Intel Mac",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.7/anarlog-macos-x86_64.dmg",
+    "file": "anarlog-macos-x86_64.dmg",
+    "size_mb": 146.5
+   }
+  ]
  },
  "flameshot-org/flameshot": {
   "version": "v15.0.0",
@@ -766,23 +781,23 @@
   ]
  },
  "netease-youdao/LobsterAI": {
-  "version": "2026.11.30",
-  "updated_at": "2026-11-30",
-  "release_url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.11.30",
+  "version": "2026.12.3",
+  "updated_at": "2026-12-04",
+  "release_url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.11.30/LobsterAI--mac-arm64.dmg",
+    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.12.3/LobsterAI--mac-arm64.dmg",
     "file": "LobsterAI--mac-arm64.dmg",
-    "size_mb": 269.9
+    "size_mb": 270.4
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.11.30/LobsterAI--mac-x64.dmg",
+    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.12.3/LobsterAI--mac-x64.dmg",
     "file": "LobsterAI--mac-x64.dmg",
-    "size_mb": 278.0
+    "size_mb": 278.6
    }
   ]
  },
@@ -814,16 +829,16 @@
   ]
  },
  "ollama/ollama": {
-  "version": "v0.40.19",
-  "updated_at": "2026-11-26",
-  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+  "version": "v0.40.21",
+  "updated_at": "2026-12-04",
+  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/Ollama.dmg",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.21/Ollama.dmg",
     "file": "Ollama.dmg",
-    "size_mb": 222.4
+    "size_mb": 224.0
    }
   ]
  },
@@ -974,21 +989,21 @@
   ]
  },
  "yairm210/Unciv": {
-  "version": "5.0.4",
-  "updated_at": "2026-11-30",
-  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.4",
+  "version": "5.0.5",
+  "updated_at": "2026-12-04",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.5",
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.6.7",
-  "updated_at": "2026-12-02",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.7",
+  "version": "v1.6.8",
+  "updated_at": "2026-12-04",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.7/AutoClip.Desktop_1.6.7_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.6.7_aarch64.dmg",
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.8/AutoClip.Desktop_1.6.8_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.6.8_aarch64.dmg",
     "size_mb": 197.2
    }
   ]
