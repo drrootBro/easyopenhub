@@ -706,16 +706,16 @@
   ]
  },
  "lightningpixel/modly": {
-  "version": "v0.5.0",
-  "updated_at": "2026-11-18",
-  "release_url": "https://github.com/lightningpixel/modly/releases/tag/v0.5.0",
+  "version": "v0.5.1",
+  "updated_at": "2026-12-05",
+  "release_url": "https://github.com/lightningpixel/modly/releases/tag/v0.5.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/lightningpixel/modly/releases/download/v0.5.0/Modly-0.5.0-arm64.dmg",
-    "file": "Modly-0.5.0-arm64.dmg",
-    "size_mb": 192.9
+    "url": "https://github.com/lightningpixel/modly/releases/download/v0.5.1/Modly-0.5.1-arm64.dmg",
+    "file": "Modly-0.5.1-arm64.dmg",
+    "size_mb": 192.4
    }
   ]
  },
