@@ -57,6 +57,11 @@ T = {
 DLZ = {"universal": "下载 Mac 通用版（所有芯片）", "apple_silicon": "下载 Mac 版（M1–M4 芯片）", "intel": "下载 Mac 版（老款 Intel 芯片）"}
 GROUPS = ["Screen & Video", "Photo & Design", "Productivity", "Voice & Audio", "AI", "Utilities"]
 GZ = {"Productivity": "效率办公", "Screen & Video": "视频与录屏", "Photo & Design": "修图与设计", "Voice & Audio": "语音与音频", "AI": "AI", "Utilities": "实用工具"}
+# Cloudflare Web Analytics: the domain is DNS-only (not proxied), so Cloudflare can't inject the beacon itself.
+# Put the site token from Cloudflare -> Web Analytics -> easyopenhub.com in data/site.json {"cf_beacon_token": "..."}.
+SITE = json.load(open(D("data", "site.json"))) if os.path.exists(D("data", "site.json")) else {}
+CF_BEACON = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "' + SITE["cf_beacon_token"] + '"}\'></script>'
+             if SITE.get("cf_beacon_token") else "")
 LOGO = open(D("logo.svg")).read() if os.path.exists(D("logo.svg")) else ""
 LOGO = re.sub(r"<\?xml.*?\?>", "", LOGO)
 
@@ -86,7 +91,7 @@ def page(L, title, desc, path, body, other_path=None, noindex=False, ld=(), og_i
 <main class="wrap">{body}</main>
 <footer class="wrap foot"><p><b>{E(t['trust'])}</b></p><p>{E(t['built'])} <a href="/{L}/about/">{'About &amp; Security' if L == 'en' else '关于与安全'}</a> · <a href="/{L}/guide/">{t['nav'][2][0]}</a> · <a href="/{L}/alternatives/">{t['nav'][1][0]}</a></p>
 <p class="muted">© 2026 EasyOpenHub. {'App names and trademarks belong to their owners. Open-source apps are made by their own developers.' if L == 'en' else '软件名称和商标归各自所有者。开源软件由各自作者开发。'}</p></footer>
-<script src="/assets/site.js" defer></script></body></html>
+<script src="/assets/site.js" defer></script>{CF_BEACON}</body></html>
 """
 
 def rel_of(a): return REL.get(a.get("repo") or "") or {}
