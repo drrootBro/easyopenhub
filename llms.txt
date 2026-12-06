@@ -32,6 +32,9 @@
 - [OpenWhispr](https://easyopenhub.com/en/openwhispr/): Voice-to-text dictation and meeting transcription for your desktop. Replaces Wispr Flow, Otter.ai.
 - [FluidVoice](https://easyopenhub.com/en/fluidvoice/): Fast on-device voice dictation app for your Mac Replaces Superwhisper, Wispr Flow.
 - [Inkscape](https://easyopenhub.com/en/inkscape/): A vector design app for logos, icons and print on your Mac: the classic Illustrator alternative, with no subscription. Replaces Adobe Illustrator.
+- [Rectangle](https://easyopenhub.com/en/rectangle/): Snap Mac windows to halves, thirds and corners with a shortcut or a drag, with no paid app. Replaces Magnet, Moom.
+- [Stats](https://easyopenhub.com/en/stats/): See CPU, memory, battery, network and temperature right in your Mac's menu bar, with no iStat Menus license. Replaces iStat Menus.
+- [Ice](https://easyopenhub.com/en/ice/): Hide and tidy the icons cluttering your Mac's menu bar, a no-subscription Bartender alternative. Replaces Bartender.
 - [darktable](https://easyopenhub.com/en/darktable/): A Lightroom-style RAW photo editor and library for your Mac, with no Adobe subscription. Replaces Adobe Lightroom, Capture One.
 - [Joplin](https://easyopenhub.com/en/joplin/): Take notes and sync them securely across your devices. Replaces Evernote, Notion.
 - [Zotero](https://easyopenhub.com/en/zotero/): Collect, organize, annotate, and cite your research sources. Replaces EndNote, Mendeley.

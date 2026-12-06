@@ -25,7 +25,7 @@ KEEP = sorted([a for a in APPS if a["status"] == "keep"], key=lambda a: -(a.get(
 NORM = {"Photoshop Generative Fill": "Adobe Photoshop", "Claude": "Claude Pro", "ChatGPT": "ChatGPT Plus", "Adobe Premiere Pro": "Premiere Pro", "ILovePDF": "iLovePDF",
         "Dragon NaturallySpeaking": "Dragon"}
 # paid apps US Mac users search alternatives for: they get a page even with a single pick
-FOCUS = {"CapCut", "Adobe Photoshop", "Adobe Illustrator", "Adobe Lightroom", "Adobe Audition", "Microsoft 365", "Excel", "MacWhisper Pro", "CleanMyMac", "Bartender", "Raycast Pro", "Screen Studio", "Permute", "Notion", "CleanShot X", "1Password",
+FOCUS = {"Magnet", "iStat Menus", "CapCut", "Adobe Photoshop", "Adobe Illustrator", "Adobe Lightroom", "Adobe Audition", "Microsoft 365", "Excel", "MacWhisper Pro", "CleanMyMac", "Bartender", "Raycast Pro", "Screen Studio", "Permute", "Notion", "CleanShot X", "1Password",
          "Wispr Flow", "Superwhisper", "Topaz Gigapixel AI", "Paste", "Loom", "TeamViewer", "Final Cut Pro", "Evernote",
          "Midjourney", "ElevenLabs", "Otter.ai", "Adobe Acrobat", "Snagit", "Camtasia", "Granola", "Descript", "Dropbox"}
 alts = lambda a: list(dict.fromkeys(NORM.get(x, x) for x in (a.get("alternative_to") or [])))

@@ -1756,11 +1756,159 @@
   }
  },
  {
+  "slug": "rectangle",
+  "name": "Rectangle",
+  "repo": "rxhanson/Rectangle",
+  "status": "priority",
+  "rank": 26,
+  "group": "Utilities",
+  "alternative_to": [
+   "Magnet",
+   "Moom"
+  ],
+  "pitch": "Snap Mac windows to halves, thirds and corners with a shortcut or a drag, with no paid app.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://rectangleapp.com",
+  "video": null,
+  "shot": null,
+  "license": "MIT",
+  "stars": null,
+  "difficulty": 1,
+  "tags": [],
+  "en": {
+   "one_liner": "Snap windows into place with keyboard shortcuts",
+   "what": "Rectangle arranges your windows: drag one to a screen edge or press a shortcut to make it fill the left half, right half, a third, a corner or the full screen. It lives in the menu bar and is free of ads and accounts.",
+   "for": "Anyone who works with two windows side by side on a Mac.",
+   "skip": "You only ever use one full-screen app at a time.",
+   "steps": [
+    "Download the .dmg above and drag Rectangle to Applications.",
+    "Allow it in System Settings → Privacy & Security → Accessibility when asked.",
+    "Press Control+Option+Left/Right arrow, or drag a window to the screen edge."
+   ],
+   "note": "The latest version needs macOS 14; older versions are linked in the project README.",
+   "faq": []
+  },
+  "zh": {
+   "one_liner": "用快捷键把窗口一键分屏",
+   "what": "Rectangle 帮你摆窗口：把窗口拖到屏幕边缘，或按快捷键，就能占左半屏、右半屏、三分之一、四个角或全屏。常驻菜单栏，没有广告也不用注册。",
+   "for": "在 Mac 上经常左右两个窗口对照工作的人。",
+   "skip": "一直只开一个全屏软件的人。",
+   "steps": [
+    "用上面的按钮下载 .dmg，拖进「应用程序」。",
+    "按提示在 系统设置 → 隐私与安全性 → 辅助功能 里允许。",
+    "按 Control+Option+左/右方向键，或把窗口拖到屏幕边缘。"
+   ],
+   "note": "最新版需要 macOS 14，旧系统的版本在项目说明里。",
+   "faq": []
+  }
+ },
+ {
+  "slug": "stats",
+  "name": "Stats",
+  "repo": "exelban/stats",
+  "status": "priority",
+  "rank": 27,
+  "group": "Utilities",
+  "alternative_to": [
+   "iStat Menus"
+  ],
+  "pitch": "See CPU, memory, battery, network and temperature right in your Mac's menu bar, with no iStat Menus license.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://github.com/exelban/stats/releases/latest",
+  "video": null,
+  "shot": null,
+  "license": "MIT",
+  "stars": null,
+  "difficulty": 1,
+  "tags": [],
+  "en": {
+   "one_liner": "System monitor in your menu bar",
+   "what": "Stats shows live CPU, GPU, memory, disk, network, battery, sensors and fan information as small widgets in the menu bar. Click any widget for a detailed popup. You choose which modules to show.",
+   "for": "People who want to know why their Mac is slow, hot or draining battery.",
+   "skip": "You never look at system stats.",
+   "steps": [
+    "Download Stats.dmg above and move it to Applications.",
+    "Open it; widgets appear in the menu bar.",
+    "Open Settings to turn modules on or off."
+   ],
+   "note": "",
+   "faq": []
+  },
+  "zh": {
+   "one_liner": "菜单栏里的系统监控",
+   "what": "Stats 把 CPU、显卡、内存、硬盘、网络、电池、温度和风扇信息做成菜单栏小部件，实时显示，点开有详细面板，模块可以自己选。",
+   "for": "想知道 Mac 为什么卡、发热或掉电快的人。",
+   "skip": "从来不看系统状态的人。",
+   "steps": [
+    "用上面的按钮下载 Stats.dmg，拖进「应用程序」。",
+    "打开后菜单栏出现小部件。",
+    "在设置里开关各个模块。"
+   ],
+   "note": "",
+   "faq": []
+  }
+ },
+ {
+  "slug": "ice",
+  "name": "Ice",
+  "repo": "jordanbaird/Ice",
+  "status": "priority",
+  "rank": 28,
+  "group": "Utilities",
+  "alternative_to": [
+   "Bartender"
+  ],
+  "pitch": "Hide and tidy the icons cluttering your Mac's menu bar, a no-subscription Bartender alternative.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://github.com/jordanbaird/Ice/releases/latest",
+  "video": null,
+  "shot": null,
+  "license": "GPL-3.0",
+  "stars": null,
+  "difficulty": 1,
+  "tags": [],
+  "en": {
+   "one_liner": "Hide and organize menu bar icons",
+   "what": "Ice hides the menu bar icons you don't need behind a click, keeps the important ones visible, and can show hidden icons in a separate bar below the menu bar. Handy on MacBooks where the notch hides icons.",
+   "for": "MacBook users whose menu bar is full or hidden behind the notch.",
+   "skip": "You only have a few menu bar icons.",
+   "steps": [
+    "Download Ice.zip from the official release page and move the app to Applications.",
+    "Allow the permissions it asks for.",
+    "Hold Command and drag icons into the visible or hidden sections."
+   ],
+   "note": "Needs macOS 14 or later. Still in active development, so some features are unfinished.",
+   "faq": []
+  },
+  "zh": {
+   "one_liner": "隐藏、整理菜单栏图标",
+   "what": "Ice 把用不到的菜单栏图标收起来，点一下才显示，重要的保持可见，还能把隐藏的图标放在菜单栏下方单独一条。MacBook 刘海挡住图标时特别有用。",
+   "for": "菜单栏图标太多、被刘海挡住的 MacBook 用户。",
+   "skip": "菜单栏图标没几个的人。",
+   "steps": [
+    "从官方发布页下载 Ice.zip，把软件拖进「应用程序」。",
+    "按提示开启权限。",
+    "按住 Command 把图标拖到显示区或隐藏区。"
+   ],
+   "note": "需要 macOS 14 及以上，还在开发中，部分功能未完成。",
+   "faq": []
+  }
+ },
+ {
   "slug": "darktable",
   "name": "darktable",
   "repo": "darktable-org/darktable",
   "status": "priority",
-  "rank": 26,
+  "rank": 29,
   "group": "Photo & Design",
   "alternative_to": [
    "Adobe Lightroom",
@@ -1813,7 +1961,7 @@
   "name": "Joplin",
   "repo": "laurent22/joplin",
   "status": "priority",
-  "rank": 27,
+  "rank": 30,
   "group": "Productivity",
   "alternative_to": [
    "Evernote",
@@ -1901,7 +2049,7 @@
   "name": "Zotero",
   "repo": "zotero/zotero",
   "status": "priority",
-  "rank": 28,
+  "rank": 31,
   "group": "Productivity",
   "alternative_to": [
    "EndNote",
@@ -1986,7 +2134,7 @@
   "name": "Flameshot",
   "repo": "flameshot-org/flameshot",
   "status": "priority",
-  "rank": 29,
+  "rank": 32,
   "group": "Screen & Video",
   "alternative_to": [
    "CleanShot X",
@@ -2068,7 +2216,7 @@
   "name": "draw.io Desktop",
   "repo": "jgraph/drawio-desktop",
   "status": "priority",
-  "rank": 30,
+  "rank": 33,
   "group": "Productivity",
   "alternative_to": [
    "Microsoft Visio",
@@ -2150,7 +2298,7 @@
   "name": "Syncthing",
   "repo": "syncthing/syncthing",
   "status": "priority",
-  "rank": 31,
+  "rank": 34,
   "group": "Utilities",
   "alternative_to": [
    "Dropbox",
@@ -2232,7 +2380,7 @@
   "name": "Super Productivity",
   "repo": "super-productivity/super-productivity",
   "status": "priority",
-  "rank": 32,
+  "rank": 35,
   "group": "Productivity",
   "alternative_to": [
    "Todoist",
@@ -2318,7 +2466,7 @@
   "name": "Meetily",
   "repo": "Zackriya-Solutions/meetily",
   "status": "priority",
-  "rank": 33,
+  "rank": 36,
   "group": "Voice & Audio",
   "alternative_to": [
    "Otter.ai",
@@ -2400,7 +2548,7 @@
   "name": "anarlog",
   "repo": "fastrepl/anarlog",
   "status": "priority",
-  "rank": 34,
+  "rank": 37,
   "group": "Voice & Audio",
   "alternative_to": [
    "Granola",
@@ -2484,7 +2632,7 @@
   "name": "Filee",
   "repo": "KnifeLemon/Filee",
   "status": "priority",
-  "rank": 35,
+  "rank": 38,
   "group": "Utilities",
   "alternative_to": [
    "Permute",
@@ -2566,7 +2714,7 @@
   "name": "Voicebox",
   "repo": "jamiepine/voicebox",
   "status": "priority",
-  "rank": 36,
+  "rank": 39,
   "group": "Voice & Audio",
   "alternative_to": [
    "ElevenLabs",
@@ -2648,7 +2796,7 @@
   "name": "VoiceStudio",
   "repo": "debpalash/VoiceStudio",
   "status": "priority",
-  "rank": 37,
+  "rank": 40,
   "group": "Voice & Audio",
   "alternative_to": [
    "ElevenLabs"
@@ -2731,7 +2879,7 @@
   "name": "Cherry Studio",
   "repo": "CherryHQ/cherry-studio",
   "status": "priority",
-  "rank": 38,
+  "rank": 41,
   "group": "AI",
   "alternative_to": [
    "ChatGPT Plus",
@@ -2815,7 +2963,7 @@
   "name": "AnythingLLM",
   "repo": "Mintplex-Labs/anything-llm",
   "status": "priority",
-  "rank": 39,
+  "rank": 42,
   "group": "AI",
   "alternative_to": [
    "ChatGPT Plus",
@@ -2898,7 +3046,7 @@
   "name": "Palmier Pro",
   "repo": "palmier-io/palmier-pro",
   "status": "priority",
-  "rank": 40,
+  "rank": 43,
   "group": "Screen & Video",
   "alternative_to": [
    "Final Cut Pro",
@@ -2978,7 +3126,7 @@
   "name": "AutoClip",
   "repo": "zhouxiaoka/autoclip",
   "status": "priority",
-  "rank": 41,
+  "rank": 44,
   "group": "Screen & Video",
   "alternative_to": [
    "Opus Clip"
@@ -3059,7 +3207,7 @@
   "name": "Abogen",
   "repo": "denizsafak/abogen",
   "status": "priority",
-  "rank": 42,
+  "rank": 45,
   "group": "Voice & Audio",
   "alternative_to": [
    "Speechify",
@@ -3141,7 +3289,7 @@
   "name": "ebook2audiobook",
   "repo": "DrewThomasson/ebook2audiobook",
   "status": "priority",
-  "rank": 43,
+  "rank": 46,
   "group": "Voice & Audio",
   "alternative_to": [
    "Speechify",
@@ -3223,7 +3371,7 @@
   "name": "Noi",
   "repo": "lencx/Noi",
   "status": "priority",
-  "rank": 44,
+  "rank": 47,
   "group": "AI",
   "alternative_to": [
    "ChatGPT Plus",
@@ -3305,7 +3453,7 @@
   "name": "Khoj",
   "repo": "khoj-ai/khoj",
   "status": "priority",
-  "rank": 45,
+  "rank": 48,
   "group": "AI",
   "alternative_to": [
    "Notion AI",
@@ -3390,7 +3538,7 @@
   "name": "ComfyUI",
   "repo": "Comfy-Org/ComfyUI",
   "status": "priority",
-  "rank": 46,
+  "rank": 49,
   "group": "AI",
   "alternative_to": [
    "Midjourney",
@@ -3472,7 +3620,7 @@
   "name": "Generative AI for Krita",
   "repo": "Acly/krita-ai-diffusion",
   "status": "priority",
-  "rank": 47,
+  "rank": 50,
   "group": "AI",
   "alternative_to": [
    "Photoshop Generative Fill"
@@ -3552,7 +3700,7 @@
   "name": "Stability Matrix",
   "repo": "LykosAI/StabilityMatrix",
   "status": "priority",
-  "rank": 48,
+  "rank": 51,
   "group": "AI",
   "alternative_to": [
    "Midjourney"
@@ -3633,7 +3781,7 @@
   "name": "SurfSense",
   "repo": "MODSetter/SurfSense",
   "status": "priority",
-  "rank": 49,
+  "rank": 52,
   "group": "AI",
   "alternative_to": [
    "NotebookLM"
@@ -3714,7 +3862,7 @@
   "name": "Banana Slides",
   "repo": "Anionex/banana-slides",
   "status": "priority",
-  "rank": 50,
+  "rank": 53,
   "group": "AI",
   "alternative_to": [
    "Gamma"
@@ -3795,7 +3943,7 @@
   "name": "PPT Master",
   "repo": "hugohe3/ppt-master",
   "status": "priority",
-  "rank": 51,
+  "rank": 54,
   "group": "AI",
   "alternative_to": [
    "Gamma",
@@ -3876,7 +4024,7 @@
   "name": "pyVideoTrans",
   "repo": "jianchang512/pyvideotrans",
   "status": "priority",
-  "rank": 52,
+  "rank": 55,
   "group": "Screen & Video",
   "alternative_to": [
    "HeyGen",
@@ -3958,7 +4106,7 @@
   "name": "FunClip",
   "repo": "modelscope/FunClip",
   "status": "priority",
-  "rank": 53,
+  "rank": 56,
   "group": "Screen & Video",
   "alternative_to": [
    "Descript"
@@ -4040,7 +4188,7 @@
   "name": "LobsterAI",
   "repo": "netease-youdao/LobsterAI",
   "status": "priority",
-  "rank": 54,
+  "rank": 57,
   "group": "AI",
   "alternative_to": [
    "Microsoft Copilot"
@@ -4120,7 +4268,7 @@
   "name": "BrowserOS neo",
   "repo": "browseros-ai/BrowserOS",
   "status": "priority",
-  "rank": 55,
+  "rank": 58,
   "group": "AI",
   "alternative_to": [
    "Perplexity Comet"
@@ -4200,7 +4348,7 @@
   "name": "BentoPDF",
   "repo": "alam00000/bentopdf",
   "status": "priority",
-  "rank": 56,
+  "rank": 59,
   "group": "Utilities",
   "alternative_to": [
    "Adobe Acrobat",
@@ -4280,7 +4428,7 @@
   "name": "Excalidraw",
   "repo": "excalidraw/excalidraw",
   "status": "priority",
-  "rank": 57,
+  "rank": 60,
   "group": "Productivity",
   "alternative_to": [
    "Miro",
@@ -4360,7 +4508,7 @@
   "name": "uBlock Origin",
   "repo": "gorhill/uBlock",
   "status": "priority",
-  "rank": 58,
+  "rank": 61,
   "group": "Utilities",
   "alternative_to": [
    "AdGuard",
@@ -4440,7 +4588,7 @@
   "name": "scrcpy",
   "repo": "Genymobile/scrcpy",
   "status": "priority",
-  "rank": 59,
+  "rank": 62,
   "group": "Utilities",
   "alternative_to": [
    "Vysor"
