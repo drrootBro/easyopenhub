@@ -861,16 +861,16 @@
   "downloads": []
  },
  "palmier-io/palmier-pro": {
-  "version": "v0.12.1",
-  "updated_at": "2026-11-02",
-  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v0.12.1",
+  "version": "v1.0.0",
+  "updated_at": "2026-12-05",
+  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.0",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v0.12.1/PalmierPro.dmg",
+    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.0/PalmierPro.dmg",
     "file": "PalmierPro.dmg",
-    "size_mb": 110.2
+    "size_mb": 111.0
    }
   ]
  },
@@ -995,16 +995,16 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.6.8",
-  "updated_at": "2026-12-04",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.8",
+  "version": "v1.6.9",
+  "updated_at": "2026-12-06",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.9",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.8/AutoClip.Desktop_1.6.8_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.6.8_aarch64.dmg",
-    "size_mb": 197.2
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.9/AutoClip.Desktop_1.6.9_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.6.9_aarch64.dmg",
+    "size_mb": 197.3
    }
   ]
  },
