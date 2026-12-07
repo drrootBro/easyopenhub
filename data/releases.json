@@ -24,30 +24,30 @@
   "downloads": []
  },
  "AppFlowy-IO/AppFlowy": {
-  "version": "0.15.1",
-  "updated_at": "2026-11-15",
-  "release_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.1",
+  "version": "0.15.2",
+  "updated_at": "2026-12-07",
+  "release_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-universal.dmg",
-    "file": "AppFlowy-0.15.1-macos-universal.dmg",
-    "size_mb": 221.0
+    "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-universal.dmg",
+    "file": "AppFlowy-0.15.2-macos-universal.dmg",
+    "size_mb": 223.0
    },
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-arm64.dmg",
-    "file": "AppFlowy-0.15.1-macos-arm64.dmg",
-    "size_mb": 113.8
+    "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-arm64.dmg",
+    "file": "AppFlowy-0.15.2-macos-arm64.dmg",
+    "size_mb": 114.8
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-x86_64.dmg",
-    "file": "AppFlowy-0.15.1-macos-x86_64.dmg",
-    "size_mb": 122.2
+    "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-x86_64.dmg",
+    "file": "AppFlowy-0.15.2-macos-x86_64.dmg",
+    "size_mb": 123.4
    }
   ]
  },
@@ -446,25 +446,10 @@
   ]
  },
  "debpalash/VoiceStudio": {
-  "version": "v0.5.8",
-  "updated_at": "2026-11-12",
-  "release_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.8",
-  "downloads": [
-   {
-    "arch": "apple_silicon",
-    "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.8/VoiceStudio-0.5.8-mac-arm64.dmg",
-    "file": "VoiceStudio-0.5.8-mac-arm64.dmg",
-    "size_mb": 271.5
-   },
-   {
-    "arch": "intel",
-    "label": "Download for Intel Mac",
-    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.5.8/VoiceStudio-0.5.8-mac-x64.dmg",
-    "file": "VoiceStudio-0.5.8-mac-x64.dmg",
-    "size_mb": 277.8
-   }
-  ]
+  "version": null,
+  "updated_at": null,
+  "release_url": null,
+  "downloads": []
  },
  "denizsafak/abogen": {
   "version": "v1.3.1",
@@ -901,23 +886,23 @@
   "downloads": []
  },
  "rustdesk/rustdesk": {
-  "version": "1.5.3",
-  "updated_at": "2026-11-09",
-  "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
+  "version": "1.5.4",
+  "updated_at": "2026-12-05",
+  "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.dmg",
-    "file": "rustdesk-1.5.3-aarch64.dmg",
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.dmg",
+    "file": "rustdesk-1.5.4-aarch64.dmg",
     "size_mb": 30.0
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.dmg",
-    "file": "rustdesk-1.5.3-x86_64.dmg",
-    "size_mb": 36.0
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.dmg",
+    "file": "rustdesk-1.5.4-x86_64.dmg",
+    "size_mb": 36.4
    }
   ]
  },
