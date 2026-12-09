@@ -85,23 +85,23 @@
   "downloads": []
  },
  "CherryHQ/cherry-studio": {
-  "version": "v2.2.6",
-  "updated_at": "2026-11-30",
-  "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.6",
+  "version": "v2.2.7",
+  "updated_at": "2026-12-08",
+  "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.7",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-arm64.dmg",
-    "file": "Cherry-Studio-2.2.6-mac-arm64.dmg",
-    "size_mb": 312.7
+    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-arm64.dmg",
+    "file": "Cherry-Studio-2.2.7-mac-arm64.dmg",
+    "size_mb": 318.0
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-x64.dmg",
-    "file": "Cherry-Studio-2.2.6-mac-x64.dmg",
-    "size_mb": 335.6
+    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-x64.dmg",
+    "file": "Cherry-Studio-2.2.7-mac-x64.dmg",
+    "size_mb": 340.8
    }
   ]
  },
@@ -163,23 +163,23 @@
   "downloads": []
  },
  "KnifeLemon/Filee": {
-  "version": "v2.5.0",
-  "updated_at": "2026-11-16",
-  "release_url": "https://github.com/KnifeLemon/Filee/releases/tag/v2.5.0",
+  "version": "v2.6.0",
+  "updated_at": "2026-12-09",
+  "release_url": "https://github.com/KnifeLemon/Filee/releases/tag/v2.6.0",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-osx-arm64.dmg",
-    "file": "Filee-2.5.0-osx-arm64.dmg",
-    "size_mb": 145.1
+    "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-osx-arm64.dmg",
+    "file": "Filee-2.6.0-osx-arm64.dmg",
+    "size_mb": 140.8
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.5.0/Filee-2.5.0-osx-x64.dmg",
-    "file": "Filee-2.5.0-osx-x64.dmg",
-    "size_mb": 152.2
+    "url": "https://github.com/KnifeLemon/Filee/releases/download/v2.6.0/Filee-2.6.0-osx-x64.dmg",
+    "file": "Filee-2.6.0-osx-x64.dmg",
+    "size_mb": 147.9
    }
   ]
  },
@@ -446,10 +446,25 @@
   ]
  },
  "debpalash/VoiceStudio": {
-  "version": null,
-  "updated_at": null,
-  "release_url": null,
-  "downloads": []
+  "version": "v0.6.0",
+  "updated_at": "2026-12-08",
+  "release_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0",
+  "downloads": [
+   {
+    "arch": "apple_silicon",
+    "label": "Download for Apple Silicon (M1–M4)",
+    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-mac-arm64.dmg",
+    "file": "VoiceStudio-0.6.0-mac-arm64.dmg",
+    "size_mb": 176.7
+   },
+   {
+    "arch": "intel",
+    "label": "Download for Intel Mac",
+    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-mac-x64.dmg",
+    "file": "VoiceStudio-0.6.0-mac-x64.dmg",
+    "size_mb": 182.7
+   }
+  ]
  },
  "denizsafak/abogen": {
   "version": "v1.3.1",
@@ -499,23 +514,23 @@
   ]
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.10",
-  "updated_at": "2026-12-08",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.10",
+  "version": "desktop_v2.0.11",
+  "updated_at": "2026-12-09",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.11",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.10/anarlog-macos-aarch64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.11/anarlog-macos-aarch64.dmg",
     "file": "anarlog-macos-aarch64.dmg",
-    "size_mb": 178.0
+    "size_mb": 179.4
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.10/anarlog-macos-x86_64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.11/anarlog-macos-x86_64.dmg",
     "file": "anarlog-macos-x86_64.dmg",
-    "size_mb": 146.9
+    "size_mb": 147.2
    }
   ]
  },
@@ -886,22 +901,22 @@
   "downloads": []
  },
  "rustdesk/rustdesk": {
-  "version": "1.5.4",
-  "updated_at": "2026-12-05",
-  "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.4",
+  "version": "1.5.5",
+  "updated_at": "2026-12-08",
+  "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.dmg",
-    "file": "rustdesk-1.5.4-aarch64.dmg",
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg",
+    "file": "rustdesk-1.5.5-aarch64.dmg",
     "size_mb": 30.0
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.dmg",
-    "file": "rustdesk-1.5.4-x86_64.dmg",
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.dmg",
+    "file": "rustdesk-1.5.5-x86_64.dmg",
     "size_mb": 36.4
    }
   ]
@@ -961,9 +976,9 @@
   "downloads": []
  },
  "syncthing/syncthing": {
-  "version": "v2.1.7",
-  "updated_at": "2026-10-21",
-  "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7",
+  "version": "v2.2.0",
+  "updated_at": "2026-12-08",
+  "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
   "downloads": []
  },
  "upscayl/upscayl": {
@@ -1014,16 +1029,16 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.7.0",
-  "updated_at": "2026-12-07",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.0",
+  "version": "v1.7.1",
+  "updated_at": "2026-12-08",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.0/AutoClip.Desktop_1.7.0_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.7.0_aarch64.dmg",
-    "size_mb": 197.4
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.1/AutoClip.Desktop_1.7.1_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.7.1_aarch64.dmg",
+    "size_mb": 194.0
    }
   ]
  },
