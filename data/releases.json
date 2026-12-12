@@ -52,23 +52,23 @@
   ]
  },
  "Augani/openreel-video": {
-  "version": "v1.2.5",
-  "updated_at": "2026-11-30",
-  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v1.2.5",
+  "version": "v2.0.1",
+  "updated_at": "2026-12-12",
+  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v2.0.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v1.2.5/OpenReel-1.2.5-arm64.dmg",
-    "file": "OpenReel-1.2.5-arm64.dmg",
-    "size_mb": 189.4
+    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.1/OpenReel-2.0.1-arm64.dmg",
+    "file": "OpenReel-2.0.1-arm64.dmg",
+    "size_mb": 189.6
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v1.2.5/OpenReel-1.2.5-x64.dmg",
-    "file": "OpenReel-1.2.5-x64.dmg",
-    "size_mb": 196.5
+    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.1/OpenReel-2.0.1-x64.dmg",
+    "file": "OpenReel-2.0.1-x64.dmg",
+    "size_mb": 196.6
    }
   ]
  },
@@ -446,23 +446,23 @@
   ]
  },
  "debpalash/VoiceStudio": {
-  "version": "v0.6.0",
-  "updated_at": "2026-12-08",
-  "release_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0",
+  "version": "v0.6.1",
+  "updated_at": "2026-12-12",
+  "release_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-mac-arm64.dmg",
-    "file": "VoiceStudio-0.6.0-mac-arm64.dmg",
-    "size_mb": 176.7
+    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-mac-arm64.dmg",
+    "file": "VoiceStudio-0.6.1-mac-arm64.dmg",
+    "size_mb": 182.7
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-mac-x64.dmg",
-    "file": "VoiceStudio-0.6.0-mac-x64.dmg",
-    "size_mb": 182.7
+    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-mac-x64.dmg",
+    "file": "VoiceStudio-0.6.1-mac-x64.dmg",
+    "size_mb": 188.6
    }
   ]
  },
@@ -514,21 +514,21 @@
   ]
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.13",
-  "updated_at": "2026-12-10",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.13",
+  "version": "desktop_v2.0.14",
+  "updated_at": "2026-12-12",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.14",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.13/anarlog-macos-aarch64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.14/anarlog-macos-aarch64.dmg",
     "file": "anarlog-macos-aarch64.dmg",
-    "size_mb": 180.5
+    "size_mb": 180.4
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.13/anarlog-macos-x86_64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.14/anarlog-macos-x86_64.dmg",
     "file": "anarlog-macos-x86_64.dmg",
     "size_mb": 148.1
    }
@@ -740,16 +740,16 @@
   ]
  },
  "localsend/localsend": {
-  "version": "v1.19.0",
-  "updated_at": "2026-11-24",
-  "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.0",
+  "version": "v1.19.1",
+  "updated_at": "2026-12-12",
+  "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0.dmg",
-    "file": "LocalSend-1.19.0.dmg",
-    "size_mb": 50.4
+    "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg",
+    "file": "LocalSend-1.19.1.dmg",
+    "size_mb": 50.5
    }
   ]
  },
@@ -780,23 +780,16 @@
   "downloads": []
  },
  "moeru-ai/airi": {
-  "version": "v0.16.0",
-  "updated_at": "2026-12-04",
-  "release_url": "https://github.com/moeru-ai/airi/releases/tag/v0.16.0",
+  "version": "v0.16.1",
+  "updated_at": "2026-12-12",
+  "release_url": "https://github.com/moeru-ai/airi/releases/tag/v0.16.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0-darwin-arm64.dmg",
-    "file": "AIRI-0.16.0-darwin-arm64.dmg",
-    "size_mb": 577.7
-   },
-   {
-    "arch": "intel",
-    "label": "Download for Intel Mac",
-    "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0-darwin-x64.dmg",
-    "file": "AIRI-0.16.0-darwin-x64.dmg",
-    "size_mb": 586.0
+    "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.1/AIRI-0.16.1-darwin-arm64.dmg",
+    "file": "AIRI-0.16.1-darwin-arm64.dmg",
+    "size_mb": 577.8
    }
   ]
  },
