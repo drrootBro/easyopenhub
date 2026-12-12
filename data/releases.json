@@ -145,9 +145,9 @@
   "downloads": []
  },
  "Genymobile/scrcpy": {
-  "version": "v5.0.1",
-  "updated_at": "2026-10-08",
-  "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.0.1",
+  "version": "v5.1",
+  "updated_at": "2026-12-11",
+  "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.1",
   "downloads": []
  },
  "KDE/kdenlive": {
@@ -801,21 +801,21 @@
   ]
  },
  "netease-youdao/LobsterAI": {
-  "version": "2026.12.3",
-  "updated_at": "2026-12-04",
-  "release_url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3",
+  "version": "2026.12.11",
+  "updated_at": "2026-12-11",
+  "release_url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.11",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.12.3/LobsterAI--mac-arm64.dmg",
+    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.12.11/LobsterAI--mac-arm64.dmg",
     "file": "LobsterAI--mac-arm64.dmg",
-    "size_mb": 270.4
+    "size_mb": 270.3
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.12.3/LobsterAI--mac-x64.dmg",
+    "url": "https://github.com/netease-youdao/LobsterAI/releases/download/2026.12.11/LobsterAI--mac-x64.dmg",
     "file": "LobsterAI--mac-x64.dmg",
     "size_mb": 278.6
    }
@@ -849,16 +849,16 @@
   ]
  },
  "ollama/ollama": {
-  "version": "v0.40.21",
-  "updated_at": "2026-12-04",
-  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+  "version": "v0.40.22",
+  "updated_at": "2026-12-05",
+  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/ollama/ollama/releases/download/v0.40.21/Ollama.dmg",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/Ollama.dmg",
     "file": "Ollama.dmg",
-    "size_mb": 224.0
+    "size_mb": 226.5
    }
   ]
  },
@@ -881,14 +881,14 @@
   "downloads": []
  },
  "palmier-io/palmier-pro": {
-  "version": "v1.0.4",
-  "updated_at": "2026-12-11",
-  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.4",
+  "version": "v1.0.5",
+  "updated_at": "2026-12-12",
+  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.5",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.4/PalmierPro.dmg",
+    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.5/PalmierPro.dmg",
     "file": "PalmierPro.dmg",
     "size_mb": 111.2
    }
@@ -1029,16 +1029,16 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.7.3",
-  "updated_at": "2026-12-10",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.3",
+  "version": "v1.7.4",
+  "updated_at": "2026-12-11",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.4",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.3/AutoClip.Desktop_1.7.3_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.7.3_aarch64.dmg",
-    "size_mb": 195.4
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.4/AutoClip.Desktop_1.7.4_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.7.4_aarch64.dmg",
+    "size_mb": 195.6
    }
   ]
  },
