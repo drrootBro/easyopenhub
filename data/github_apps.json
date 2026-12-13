@@ -11089,5 +11089,155 @@
     }
    ]
   }
+ },
+ {
+  "slug": "handbrake",
+  "name": "HandBrake",
+  "repo": "HandBrake/HandBrake",
+  "status": "priority",
+  "rank": 63,
+  "group": "Screen & Video",
+  "alternative_to": [
+   "Permute",
+   "Wondershare UniConverter"
+  ],
+  "pitch": "Shrink and convert any video into a phone-friendly MP4 on your Mac, with no subscription.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://handbrake.fr",
+  "video": null,
+  "shot": null,
+  "license": "GPL-2.0",
+  "stars": null,
+  "difficulty": 1,
+  "tags": [],
+  "en": {
+   "one_liner": "Convert and shrink videos into MP4",
+   "what": "HandBrake turns almost any video file into MP4 or MKV. Pick a preset such as \"Fast 1080p30\" or an Apple device preset, press Start, and it makes a smaller file that plays anywhere. It runs on your Mac, so your videos are not uploaded anywhere.",
+   "for": "Anyone with huge screen recordings, camera clips or old videos that need to be smaller or play on a phone.",
+   "skip": "You only need to trim a clip; QuickTime already does that.",
+   "steps": [
+    "Download the .dmg above and drag HandBrake to Applications.",
+    "Open it and choose your video file.",
+    "Pick a preset on the right (Fast 1080p30 is a good start), choose where to save, and press Start."
+   ],
+   "note": "HandBrake converts video; it does not copy-protected discs.",
+   "faq": []
+  },
+  "zh": {
+   "one_liner": "视频转格式、压缩成 MP4",
+   "what": "HandBrake 能把几乎任何视频转成 MP4 或 MKV。选一个预设（比如 Fast 1080p30 或苹果设备预设），点开始，就得到一个更小、到处都能播的文件。全程在你的 Mac 上处理，视频不会上传。",
+   "for": "录屏、相机视频太大，或旧视频手机打不开的人。",
+   "skip": "只是剪掉一段的话，系统自带的 QuickTime 就够了。",
+   "steps": [
+    "用上面的按钮下载 .dmg，拖进「应用程序」。",
+    "打开后选择你的视频文件。",
+    "在右边选一个预设（先用 Fast 1080p30），选保存位置，点 Start。"
+   ],
+   "note": "HandBrake 只做转码，不破解带版权保护的光盘。",
+   "faq": []
+  }
+ },
+ {
+  "slug": "monitorcontrol",
+  "name": "MonitorControl",
+  "repo": "MonitorControl/MonitorControl",
+  "status": "priority",
+  "rank": 64,
+  "group": "Utilities",
+  "alternative_to": [
+   "Lunar",
+   "DisplayBuddy"
+  ],
+  "pitch": "Change your external monitor's brightness and volume with the Mac keyboard keys, no paid app needed.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://github.com/MonitorControl/MonitorControl",
+  "video": null,
+  "shot": null,
+  "license": "MIT",
+  "stars": null,
+  "difficulty": 1,
+  "tags": [],
+  "en": {
+   "one_liner": "Control external monitor brightness from your Mac",
+   "what": "MonitorControl lets the brightness and volume keys on your Mac keyboard work on an external monitor, the same way they work on the built-in screen. It sits in the menu bar with a slider for each display.",
+   "for": "Anyone with an external monitor who is tired of pressing the buttons on the back of the screen.",
+   "skip": "You only use the MacBook's own screen or an Apple display.",
+   "steps": [
+    "Download the .dmg above and drag MonitorControl to Applications.",
+    "Open it and allow Accessibility access when asked, so the keyboard keys work.",
+    "Use the brightness keys, or the menu bar slider, to change the external screen."
+   ],
+   "note": "Some monitors or adapters do not accept brightness commands; the app then dims the picture in software instead.",
+   "faq": []
+  },
+  "zh": {
+   "one_liner": "用 Mac 键盘调外接显示器亮度",
+   "what": "MonitorControl 让 Mac 键盘上的亮度键和音量键也能控制外接显示器，跟调自带屏幕一样。它常驻菜单栏，每块屏幕一个滑块。",
+   "for": "接了外接显示器、受够了去按显示器背后按钮的人。",
+   "skip": "只用 MacBook 自带屏幕或苹果显示器的人。",
+   "steps": [
+    "用上面的按钮下载 .dmg，拖进「应用程序」。",
+    "打开后按提示允许「辅助功能」权限，键盘按键才能生效。",
+    "按亮度键或用菜单栏滑块调节外接屏幕。"
+   ],
+   "note": "少数显示器或转接头不接受亮度指令，这时软件会改用画面变暗的方式。",
+   "faq": []
+  }
+ },
+ {
+  "slug": "linearmouse",
+  "name": "LinearMouse",
+  "repo": "linearmouse/linearmouse",
+  "status": "priority",
+  "rank": 65,
+  "group": "Utilities",
+  "alternative_to": [
+   "SteerMouse",
+   "USB Overdrive"
+  ],
+  "pitch": "Fix mouse scrolling and speed on a Mac and set each mouse button, without a paid driver.",
+  "category": "tool",
+  "platforms": [
+   "macOS"
+  ],
+  "official_url": "https://linearmouse.app",
+  "video": null,
+  "shot": null,
+  "license": "MIT",
+  "stars": null,
+  "difficulty": 1,
+  "tags": [],
+  "en": {
+   "one_liner": "Better mouse settings for Mac",
+   "what": "LinearMouse fixes the things macOS does not let you change for a regular mouse: reverse scrolling only for the mouse (not the trackpad), turn off mouse acceleration, set scroll speed, and assign the side buttons to Back/Forward or other actions.",
+   "for": "Anyone using a normal USB or Bluetooth mouse with a Mac.",
+   "skip": "You only use the trackpad or an Apple Magic Mouse and are happy with it.",
+   "steps": [
+    "Download the .dmg above and drag LinearMouse to Applications.",
+    "Open it and allow Accessibility access when asked.",
+    "Pick your mouse in the window and change scrolling, pointer speed or buttons."
+   ],
+   "note": "Settings can be different for each mouse and for the trackpad.",
+   "faq": []
+  },
+  "zh": {
+   "one_liner": "给 Mac 上的普通鼠标做好设置",
+   "what": "LinearMouse 补上 macOS 对普通鼠标不给改的设置：只让鼠标反向滚动（不影响触控板）、关掉鼠标加速、调滚动速度，把侧键设成前进/后退等功能。",
+   "for": "在 Mac 上用普通 USB 或蓝牙鼠标的人。",
+   "skip": "只用触控板或苹果妙控鼠标、并且觉得够用的人。",
+   "steps": [
+    "用上面的按钮下载 .dmg，拖进「应用程序」。",
+    "打开后按提示允许「辅助功能」权限。",
+    "在窗口里选你的鼠标，改滚动、指针速度或按键。"
+   ],
+   "note": "每个鼠标和触控板可以分别设置。",
+   "faq": []
+  }
  }
 ]

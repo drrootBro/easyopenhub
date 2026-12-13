@@ -69,3 +69,6 @@
 - [Excalidraw](https://easyopenhub.com/en/excalidraw/): Sketch hand-drawn diagrams on a collaborative whiteboard. Replaces Miro, Lucidchart.
 - [uBlock Origin](https://easyopenhub.com/en/ublock-origin/): Block ads, trackers, and malicious sites in your browser. Replaces AdGuard, AdBlock Plus.
 - [scrcpy](https://easyopenhub.com/en/scrcpy/): Display and control your Android phone from your computer. Replaces Vysor.
+- [HandBrake](https://easyopenhub.com/en/handbrake/): Shrink and convert any video into a phone-friendly MP4 on your Mac, with no subscription. Replaces Permute, Wondershare UniConverter.
+- [MonitorControl](https://easyopenhub.com/en/monitorcontrol/): Change your external monitor's brightness and volume with the Mac keyboard keys, no paid app needed. Replaces Lunar, DisplayBuddy.
+- [LinearMouse](https://easyopenhub.com/en/linearmouse/): Fix mouse scrolling and speed on a Mac and set each mouse button, without a paid driver. Replaces SteerMouse, USB Overdrive.
