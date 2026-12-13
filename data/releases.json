@@ -6,9 +6,9 @@
   "downloads": []
  },
  "Acly/krita-ai-diffusion": {
-  "version": "v1.53.0",
-  "updated_at": "2026-08-22",
-  "release_url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v1.53.0",
+  "version": "v2.0.1",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v2.0.1",
   "downloads": []
  },
  "Anionex/banana-slides": {
@@ -73,9 +73,9 @@
   ]
  },
  "CapSoftware/Cap": {
-  "version": "cap-v0.7.0",
+  "version": "cap-v0.7.1",
   "updated_at": "2026-12-13",
-  "release_url": "https://github.com/CapSoftware/Cap/releases/tag/cap-v0.7.0",
+  "release_url": "https://github.com/CapSoftware/Cap/releases/tag/cap-v0.7.1",
   "downloads": []
  },
  "ChatGPTNextWeb/NextChat": {
@@ -149,6 +149,20 @@
   "updated_at": "2026-12-11",
   "release_url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.1",
   "downloads": []
+ },
+ "HandBrake/HandBrake": {
+  "version": "1.11.2",
+  "updated_at": "2026-06-07",
+  "release_url": "https://github.com/HandBrake/HandBrake/releases/tag/1.11.2",
+  "downloads": [
+   {
+    "arch": "universal",
+    "label": "Download for Mac (Universal)",
+    "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2.dmg",
+    "file": "HandBrake-1.11.2.dmg",
+    "size_mb": 45.8
+   }
+  ]
  },
  "KDE/kdenlive": {
   "version": null,
@@ -235,6 +249,20 @@
     "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.dmg",
     "file": "AnythingLLMDesktop.dmg",
     "size_mb": 479.3
+   }
+  ]
+ },
+ "MonitorControl/MonitorControl": {
+  "version": "v4.4.0",
+  "updated_at": "2026-09-15",
+  "release_url": "https://github.com/MonitorControl/MonitorControl/releases/tag/v4.4.0",
+  "downloads": [
+   {
+    "arch": "universal",
+    "label": "Download for Mac (Universal)",
+    "url": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg",
+    "file": "MonitorControl.4.4.0.dmg",
+    "size_mb": 19.4
    }
   ]
  },
@@ -500,37 +528,37 @@
   "downloads": []
  },
  "exelban/stats": {
-  "version": "v3.1.3",
-  "updated_at": "2026-12-06",
-  "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.3",
+  "version": "v3.1.4",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.4",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/exelban/stats/releases/download/v3.1.3/Stats.dmg",
+    "url": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
     "file": "Stats.dmg",
     "size_mb": 8.4
    }
   ]
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.14",
-  "updated_at": "2026-12-12",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.14",
+  "version": "desktop_v2.0.15",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.15",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.14/anarlog-macos-aarch64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.15/anarlog-macos-aarch64.dmg",
     "file": "anarlog-macos-aarch64.dmg",
-    "size_mb": 180.4
+    "size_mb": 180.3
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.14/anarlog-macos-x86_64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.15/anarlog-macos-x86_64.dmg",
     "file": "anarlog-macos-x86_64.dmg",
-    "size_mb": 148.1
+    "size_mb": 147.5
    }
   ]
  },
@@ -736,6 +764,20 @@
     "url": "https://github.com/lightningpixel/modly/releases/download/v0.5.2/Modly-0.5.2-arm64.dmg",
     "file": "Modly-0.5.2-arm64.dmg",
     "size_mb": 192.6
+   }
+  ]
+ },
+ "linearmouse/linearmouse": {
+  "version": "v0.13.0",
+  "updated_at": "2026-11-15",
+  "release_url": "https://github.com/linearmouse/linearmouse/releases/tag/v0.13.0",
+  "downloads": [
+   {
+    "arch": "universal",
+    "label": "Download for Mac (Universal)",
+    "url": "https://github.com/linearmouse/linearmouse/releases/download/v0.13.0/LinearMouse.dmg",
+    "file": "LinearMouse.dmg",
+    "size_mb": 5.9
    }
   ]
  },
@@ -1016,21 +1058,21 @@
   ]
  },
  "yairm210/Unciv": {
-  "version": "5.0.6",
-  "updated_at": "2026-12-06",
-  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.6",
+  "version": "5.0.7",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.7",
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.7.4",
-  "updated_at": "2026-12-11",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.4",
+  "version": "v1.7.5",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.5",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.4/AutoClip.Desktop_1.7.4_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.7.4_aarch64.dmg",
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.5/AutoClip.Desktop_1.7.5_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.7.5_aarch64.dmg",
     "size_mb": 195.6
    }
   ]
