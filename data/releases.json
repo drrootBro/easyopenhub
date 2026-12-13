@@ -73,9 +73,9 @@
   ]
  },
  "CapSoftware/Cap": {
-  "version": "cap-v0.6.3",
-  "updated_at": "2026-11-11",
-  "release_url": "https://github.com/CapSoftware/Cap/releases/tag/cap-v0.6.3",
+  "version": "cap-v0.7.0",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/CapSoftware/Cap/releases/tag/cap-v0.7.0",
   "downloads": []
  },
  "ChatGPTNextWeb/NextChat": {
@@ -133,9 +133,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.6",
-  "updated_at": "2026-12-05",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.6",
+  "version": "v26.12.12",
+  "updated_at": "2026-12-13",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.12",
   "downloads": []
  },
  "GNOME/gimp": {
