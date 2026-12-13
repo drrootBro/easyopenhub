@@ -665,8 +665,8 @@
   "slug": "upscayl",
   "name": "Upscayl",
   "repo": "upscayl/upscayl",
-  "status": "priority",
-  "rank": 11,
+  "status": "keep",
+  "rank": null,
   "group": "AI",
   "alternative_to": [
    "Topaz Gigapixel AI"
@@ -1858,8 +1858,8 @@
   "slug": "ice",
   "name": "Ice",
   "repo": "jordanbaird/Ice",
-  "status": "priority",
-  "rank": 28,
+  "status": "keep",
+  "rank": null,
   "group": "Utilities",
   "alternative_to": [
    "Bartender"
