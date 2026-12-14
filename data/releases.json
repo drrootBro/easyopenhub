@@ -308,22 +308,22 @@
   "downloads": []
  },
  "OpenWhispr/openwhispr": {
-  "version": "v1.12.6",
-  "updated_at": "2026-12-11",
-  "release_url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+  "version": "v1.12.7",
+  "updated_at": "2026-12-14",
+  "release_url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.7",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.6/OpenWhispr-1.12.6-arm64.dmg",
-    "file": "OpenWhispr-1.12.6-arm64.dmg",
+    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.7/OpenWhispr-1.12.7-arm64.dmg",
+    "file": "OpenWhispr-1.12.7-arm64.dmg",
     "size_mb": 356.7
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.6/OpenWhispr-1.12.6.dmg",
-    "file": "OpenWhispr-1.12.6.dmg",
+    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.7/OpenWhispr-1.12.7.dmg",
+    "file": "OpenWhispr-1.12.7.dmg",
     "size_mb": 343.8
    }
   ]
@@ -542,23 +542,23 @@
   ]
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.15",
-  "updated_at": "2026-12-13",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.15",
+  "version": "desktop_v2.0.16",
+  "updated_at": "2026-12-14",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.16",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.15/anarlog-macos-aarch64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.16/anarlog-macos-aarch64.dmg",
     "file": "anarlog-macos-aarch64.dmg",
-    "size_mb": 180.3
+    "size_mb": 180.5
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.15/anarlog-macos-x86_64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.16/anarlog-macos-x86_64.dmg",
     "file": "anarlog-macos-x86_64.dmg",
-    "size_mb": 147.5
+    "size_mb": 147.8
    }
   ]
  },
@@ -584,9 +584,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v6.11.0",
-  "updated_at": "2026-12-07",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0",
+  "version": "v7.0.0",
+  "updated_at": "2026-12-14",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0",
   "downloads": []
  },
  "iina/iina": {
@@ -673,9 +673,9 @@
   ]
  },
  "jianchang512/pyvideotrans": {
-  "version": "v4.20",
-  "updated_at": "2026-11-29",
-  "release_url": "https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20",
+  "version": "v4.21",
+  "updated_at": "2026-12-14",
+  "release_url": "https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21",
   "downloads": []
  },
  "jordanbaird/Ice": {
