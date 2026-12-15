@@ -106,9 +106,9 @@
   ]
  },
  "Comfy-Org/ComfyUI": {
-  "version": "v0.48.0",
-  "updated_at": "2026-12-09",
-  "release_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+  "version": "v0.49.0",
+  "updated_at": "2026-12-15",
+  "release_url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
   "downloads": []
  },
  "DayuanJiang/next-ai-draw-io": {
@@ -542,23 +542,23 @@
   ]
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.16",
-  "updated_at": "2026-12-14",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.16",
+  "version": "desktop_v2.0.17",
+  "updated_at": "2026-12-15",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.17",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.16/anarlog-macos-aarch64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.17/anarlog-macos-aarch64.dmg",
     "file": "anarlog-macos-aarch64.dmg",
-    "size_mb": 180.5
+    "size_mb": 180.8
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.16/anarlog-macos-x86_64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.17/anarlog-macos-x86_64.dmg",
     "file": "anarlog-macos-x86_64.dmg",
-    "size_mb": 147.8
+    "size_mb": 148.5
    }
   ]
  },
@@ -584,9 +584,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v7.0.0",
+  "version": "v7.1.0",
   "updated_at": "2026-12-14",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0",
   "downloads": []
  },
  "iina/iina": {
@@ -645,30 +645,30 @@
   ]
  },
  "jgraph/drawio-desktop": {
-  "version": "v32.8.0",
-  "updated_at": "2026-12-03",
-  "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.0",
+  "version": "v32.8.8",
+  "updated_at": "2026-12-15",
+  "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.8",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg",
-    "file": "draw.io-universal-32.8.0.dmg",
-    "size_mb": 254.2
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-universal-32.8.8.dmg",
+    "file": "draw.io-universal-32.8.8.dmg",
+    "size_mb": 247.8
    },
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg",
-    "file": "draw.io-arm64-32.8.0.dmg",
-    "size_mb": 157.0
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.dmg",
+    "file": "draw.io-arm64-32.8.8.dmg",
+    "size_mb": 148.4
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.dmg",
-    "file": "draw.io-x64-32.8.0.dmg",
-    "size_mb": 163.8
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.dmg",
+    "file": "draw.io-x64-32.8.8.dmg",
+    "size_mb": 155.3
    }
   ]
  },
@@ -916,23 +916,23 @@
   "downloads": []
  },
  "palmier-io/palmier-pro": {
-  "version": "v1.0.5",
-  "updated_at": "2026-12-12",
-  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.5",
+  "version": "v1.0.6",
+  "updated_at": "2026-12-15",
+  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.6",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.5/PalmierPro.dmg",
+    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.6/PalmierPro.dmg",
     "file": "PalmierPro.dmg",
-    "size_mb": 111.2
+    "size_mb": 102.6
    }
   ]
  },
  "ppy/osu": {
-  "version": "2026.1117.0-lazer",
-  "updated_at": "2026-11-17",
-  "release_url": "https://github.com/ppy/osu/releases/tag/2026.1117.0-lazer",
+  "version": "2026.1215.0-lazer",
+  "updated_at": "2026-12-15",
+  "release_url": "https://github.com/ppy/osu/releases/tag/2026.1215.0-lazer",
   "downloads": []
  },
  "rustdesk/rustdesk": {
@@ -1064,16 +1064,16 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.7.5",
-  "updated_at": "2026-12-13",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.5",
+  "version": "v1.7.6",
+  "updated_at": "2026-12-14",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.6",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.5/AutoClip.Desktop_1.7.5_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.7.5_aarch64.dmg",
-    "size_mb": 195.6
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.6/AutoClip.Desktop_1.7.6_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.7.6_aarch64.dmg",
+    "size_mb": 211.2
    }
   ]
  },
