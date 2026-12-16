@@ -133,9 +133,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.12",
+  "version": "v26.12.16",
   "updated_at": "2026-12-13",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.12",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.16",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -308,25 +308,10 @@
   "downloads": []
  },
  "OpenWhispr/openwhispr": {
-  "version": "v1.12.7",
-  "updated_at": "2026-12-14",
-  "release_url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.7",
-  "downloads": [
-   {
-    "arch": "apple_silicon",
-    "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.7/OpenWhispr-1.12.7-arm64.dmg",
-    "file": "OpenWhispr-1.12.7-arm64.dmg",
-    "size_mb": 356.7
-   },
-   {
-    "arch": "intel",
-    "label": "Download for Intel Mac",
-    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.7/OpenWhispr-1.12.7.dmg",
-    "file": "OpenWhispr-1.12.7.dmg",
-    "size_mb": 343.8
-   }
-  ]
+  "version": "llama-vulkan-b12110",
+  "updated_at": "2026-12-15",
+  "release_url": "https://github.com/OpenWhispr/openwhispr/releases/tag/llama-vulkan-b12110",
+  "downloads": []
  },
  "RVC-Boss/GPT-SoVITS": {
   "version": null,
@@ -957,16 +942,16 @@
   ]
  },
  "rxhanson/Rectangle": {
-  "version": "v2.0.5",
-  "updated_at": "2026-11-20",
-  "release_url": "https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5",
+  "version": "v2.0.6",
+  "updated_at": "2026-12-16",
+  "release_url": "https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.5/Rectangle2.0.5.dmg",
-    "file": "Rectangle2.0.5.dmg",
-    "size_mb": 4.7
+    "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.6/Rectangle2.0.6.dmg",
+    "file": "Rectangle2.0.6.dmg",
+    "size_mb": 5.2
    }
   ]
  },
@@ -1064,15 +1049,15 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.7.6",
-  "updated_at": "2026-12-14",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.6",
+  "version": "v1.7.7",
+  "updated_at": "2026-12-16",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.7",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.6/AutoClip.Desktop_1.7.6_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.7.6_aarch64.dmg",
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.7/AutoClip.Desktop_1.7.7_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.7.7_aarch64.dmg",
     "size_mb": 211.2
    }
   ]
