@@ -334,16 +334,16 @@
   ]
  },
  "altic-dev/FluidVoice": {
-  "version": "v1.6.14",
-  "updated_at": "2026-12-09",
-  "release_url": "https://github.com/altic-dev/FluidVoice/releases/tag/v1.6.14",
+  "version": "v1.6.15",
+  "updated_at": "2026-12-16",
+  "release_url": "https://github.com/altic-dev/FluidVoice/releases/tag/v1.6.15",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.14/Fluid-oss-1.6.14.dmg",
-    "file": "Fluid-oss-1.6.14.dmg",
-    "size_mb": 77.9
+    "url": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.15/Fluid-oss-1.6.15.dmg",
+    "file": "Fluid-oss-1.6.15.dmg",
+    "size_mb": 78.8
    }
   ]
  },
@@ -527,23 +527,23 @@
   ]
  },
  "fastrepl/anarlog": {
-  "version": "desktop_v2.0.17",
-  "updated_at": "2026-12-15",
-  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.17",
+  "version": "desktop_v2.0.18",
+  "updated_at": "2026-12-16",
+  "release_url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.18",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.17/anarlog-macos-aarch64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.18/anarlog-macos-aarch64.dmg",
     "file": "anarlog-macos-aarch64.dmg",
-    "size_mb": 180.8
+    "size_mb": 180.9
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.17/anarlog-macos-x86_64.dmg",
+    "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.18/anarlog-macos-x86_64.dmg",
     "file": "anarlog-macos-x86_64.dmg",
-    "size_mb": 148.5
+    "size_mb": 148.8
    }
   ]
  },
@@ -569,9 +569,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v7.1.0",
-  "updated_at": "2026-12-14",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0",
+  "version": "v7.2.0",
+  "updated_at": "2026-12-16",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0",
   "downloads": []
  },
  "iina/iina": {
@@ -869,16 +869,16 @@
   ]
  },
  "ollama/ollama": {
-  "version": "v0.40.22",
-  "updated_at": "2026-12-05",
-  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+  "version": "v0.40.23",
+  "updated_at": "2026-12-14",
+  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/ollama/ollama/releases/download/v0.40.22/Ollama.dmg",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.23/Ollama.dmg",
     "file": "Ollama.dmg",
-    "size_mb": 226.5
+    "size_mb": 227.3
    }
   ]
  },
@@ -901,16 +901,16 @@
   "downloads": []
  },
  "palmier-io/palmier-pro": {
-  "version": "v1.0.6",
-  "updated_at": "2026-12-15",
-  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.6",
+  "version": "v1.0.8",
+  "updated_at": "2026-12-17",
+  "release_url": "https://github.com/palmier-io/palmier-pro/releases/tag/v1.0.8",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.6/PalmierPro.dmg",
+    "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.8/PalmierPro.dmg",
     "file": "PalmierPro.dmg",
-    "size_mb": 102.6
+    "size_mb": 108.7
    }
   ]
  },
