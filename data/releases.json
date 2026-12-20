@@ -302,9 +302,9 @@
   ]
  },
  "OpenTTD/OpenTTD": {
-  "version": "15.3",
-  "updated_at": "2026-04-04",
-  "release_url": "https://github.com/OpenTTD/OpenTTD/releases/tag/15.3",
+  "version": "16.0",
+  "updated_at": "2026-12-19",
+  "release_url": "https://github.com/OpenTTD/OpenTTD/releases/tag/16.0",
   "downloads": []
  },
  "OpenWhispr/openwhispr": {
@@ -397,9 +397,9 @@
   ]
  },
  "browseros-ai/BrowserOS": {
-  "version": "ext-browserclaw/v0.2.72.0",
-  "updated_at": "2026-12-10",
-  "release_url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-browserclaw/v0.2.72.0",
+  "version": "ext-bugreporter/v58.0.0.0",
+  "updated_at": "2026-12-19",
+  "release_url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-bugreporter/v58.0.0.0",
   "downloads": []
  },
  "chidiwilliams/buzz": {
@@ -753,16 +753,16 @@
   ]
  },
  "linearmouse/linearmouse": {
-  "version": "v0.13.0",
-  "updated_at": "2026-11-15",
-  "release_url": "https://github.com/linearmouse/linearmouse/releases/tag/v0.13.0",
+  "version": "v0.14.0",
+  "updated_at": "2026-12-19",
+  "release_url": "https://github.com/linearmouse/linearmouse/releases/tag/v0.14.0",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/linearmouse/linearmouse/releases/download/v0.13.0/LinearMouse.dmg",
+    "url": "https://github.com/linearmouse/linearmouse/releases/download/v0.14.0/LinearMouse.dmg",
     "file": "LinearMouse.dmg",
-    "size_mb": 5.9
+    "size_mb": 6.8
    }
   ]
  },
@@ -876,16 +876,16 @@
   ]
  },
  "ollama/ollama": {
-  "version": "v0.40.24",
-  "updated_at": "2026-12-17",
-  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+  "version": "v0.40.25",
+  "updated_at": "2026-12-19",
+  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/ollama/ollama/releases/download/v0.40.24/Ollama.dmg",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.25/Ollama.dmg",
     "file": "Ollama.dmg",
-    "size_mb": 228.0
+    "size_mb": 228.2
    }
   ]
  },
@@ -1050,24 +1050,16 @@
   ]
  },
  "yairm210/Unciv": {
-  "version": "5.0.7",
-  "updated_at": "2026-12-13",
-  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.7",
+  "version": "5.0.8",
+  "updated_at": "2026-12-19",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.8",
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.7.9",
-  "updated_at": "2026-12-18",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.7.9",
-  "downloads": [
-   {
-    "arch": "apple_silicon",
-    "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.9/AutoClip.Desktop_1.7.9_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.7.9_aarch64.dmg",
-    "size_mb": 211.7
-   }
-  ]
+  "version": "templates-catalog-p3",
+  "updated_at": "2026-12-19",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/templates-catalog-p3",
+  "downloads": []
  },
  "zotero/zotero": {
   "version": null,
