@@ -18,9 +18,9 @@
   "downloads": []
  },
  "Anuken/Mindustry": {
-  "version": "v160.8",
-  "updated_at": "2026-11-18",
-  "release_url": "https://github.com/Anuken/Mindustry/releases/tag/v160.8",
+  "version": "v160.9",
+  "updated_at": "2026-12-21",
+  "release_url": "https://github.com/Anuken/Mindustry/releases/tag/v160.9",
   "downloads": []
  },
  "AppFlowy-IO/AppFlowy": {
@@ -52,22 +52,22 @@
   ]
  },
  "Augani/openreel-video": {
-  "version": "v2.0.1",
-  "updated_at": "2026-12-12",
-  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v2.0.1",
+  "version": "v2.0.2",
+  "updated_at": "2026-12-21",
+  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v2.0.2",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.1/OpenReel-2.0.1-arm64.dmg",
-    "file": "OpenReel-2.0.1-arm64.dmg",
+    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.2/OpenReel-2.0.2-arm64.dmg",
+    "file": "OpenReel-2.0.2-arm64.dmg",
     "size_mb": 189.6
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.1/OpenReel-2.0.1-x64.dmg",
-    "file": "OpenReel-2.0.1-x64.dmg",
+    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.2/OpenReel-2.0.2-x64.dmg",
+    "file": "OpenReel-2.0.2-x64.dmg",
     "size_mb": 196.6
    }
   ]
@@ -85,23 +85,23 @@
   "downloads": []
  },
  "CherryHQ/cherry-studio": {
-  "version": "v2.2.9",
-  "updated_at": "2026-12-20",
-  "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.9",
+  "version": "v2.2.10",
+  "updated_at": "2026-12-21",
+  "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.10",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-arm64.dmg",
-    "file": "Cherry-Studio-2.2.9-mac-arm64.dmg",
-    "size_mb": 320.0
+    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-arm64.dmg",
+    "file": "Cherry-Studio-2.2.10-mac-arm64.dmg",
+    "size_mb": 225.8
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.9/Cherry-Studio-2.2.9-mac-x64.dmg",
-    "file": "Cherry-Studio-2.2.9-mac-x64.dmg",
-    "size_mb": 343.4
+    "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-x64.dmg",
+    "file": "Cherry-Studio-2.2.10-mac-x64.dmg",
+    "size_mb": 256.8
    }
   ]
  },
@@ -133,9 +133,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.16",
-  "updated_at": "2026-12-13",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.16",
+  "version": "v26.12.21",
+  "updated_at": "2026-12-22",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.21",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -445,16 +445,16 @@
   ]
  },
  "darktable-org/darktable": {
-  "version": "release-5.6.2",
-  "updated_at": "2026-10-04",
-  "release_url": "https://github.com/darktable-org/darktable/releases/tag/release-5.6.2",
+  "version": "release-5.8.0",
+  "updated_at": "2026-12-21",
+  "release_url": "https://github.com/darktable-org/darktable/releases/tag/release-5.8.0",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-arm64.dmg",
-    "file": "darktable-5.6.2-arm64.dmg",
-    "size_mb": 84.8
+    "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-arm64.dmg",
+    "file": "darktable-5.8.0-arm64.dmg",
+    "size_mb": 109.3
    }
   ]
  },
@@ -569,9 +569,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v7.4.0",
-  "updated_at": "2026-12-20",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v7.4.0",
+  "version": "v8.0.0",
+  "updated_at": "2026-12-21",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.0.0",
   "downloads": []
  },
  "iina/iina": {
@@ -801,9 +801,9 @@
   ]
  },
  "modelscope/FunClip": {
-  "version": "v2.2.1",
-  "updated_at": "2026-09-01",
-  "release_url": "https://github.com/modelscope/FunClip/releases/tag/v2.2.1",
+  "version": "v2.2.2",
+  "updated_at": "2026-12-21",
+  "release_url": "https://github.com/modelscope/FunClip/releases/tag/v2.2.2",
   "downloads": []
  },
  "moeru-ai/airi": {
@@ -1056,16 +1056,16 @@
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.8.0",
-  "updated_at": "2026-12-20",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.0",
+  "version": "v1.8.1",
+  "updated_at": "2026-12-22",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.1",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.0/AutoClip.Desktop_1.8.0_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.8.0_aarch64.dmg",
-    "size_mb": 211.9
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.1/AutoClip.Desktop_1.8.1_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.8.1_aarch64.dmg",
+    "size_mb": 210.3
    }
   ]
  },
