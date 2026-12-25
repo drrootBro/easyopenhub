@@ -52,23 +52,23 @@
   ]
  },
  "Augani/openreel-video": {
-  "version": "v2.0.3",
-  "updated_at": "2026-12-22",
-  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v2.0.3",
+  "version": "v2.0.4",
+  "updated_at": "2026-12-24",
+  "release_url": "https://github.com/Augani/openreel-video/releases/tag/v2.0.4",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.3/OpenReel-2.0.3-arm64.dmg",
-    "file": "OpenReel-2.0.3-arm64.dmg",
-    "size_mb": 164.6
+    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.4/OpenReel-2.0.4-arm64.dmg",
+    "file": "OpenReel-2.0.4-arm64.dmg",
+    "size_mb": 164.4
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.3/OpenReel-2.0.3-x64.dmg",
-    "file": "OpenReel-2.0.3-x64.dmg",
-    "size_mb": 176.5
+    "url": "https://github.com/Augani/openreel-video/releases/download/v2.0.4/OpenReel-2.0.4-x64.dmg",
+    "file": "OpenReel-2.0.4-x64.dmg",
+    "size_mb": 176.3
    }
   ]
  },
@@ -133,9 +133,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.24",
-  "updated_at": "2026-12-23",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.24",
+  "version": "v26.12.25",
+  "updated_at": "2026-12-24",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.25",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -308,10 +308,25 @@
   "downloads": []
  },
  "OpenWhispr/openwhispr": {
-  "version": "windows-desktop-agent-v1.0.0",
-  "updated_at": "2026-12-23",
-  "release_url": "https://github.com/OpenWhispr/openwhispr/releases/tag/windows-desktop-agent-v1.0.0",
-  "downloads": []
+  "version": "v1.12.8",
+  "updated_at": "2026-12-24",
+  "release_url": "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.8",
+  "downloads": [
+   {
+    "arch": "apple_silicon",
+    "label": "Download for Apple Silicon (M1–M4)",
+    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.8/OpenWhispr-1.12.8-arm64.dmg",
+    "file": "OpenWhispr-1.12.8-arm64.dmg",
+    "size_mb": 358.8
+   },
+   {
+    "arch": "intel",
+    "label": "Download for Intel Mac",
+    "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.8/OpenWhispr-1.12.8.dmg",
+    "file": "OpenWhispr-1.12.8.dmg",
+    "size_mb": 354.2
+   }
+  ]
  },
  "RVC-Boss/GPT-SoVITS": {
   "version": null,
@@ -397,9 +412,9 @@
   ]
  },
  "browseros-ai/BrowserOS": {
-  "version": "ext-bugreporter/v58.0.0.0",
-  "updated_at": "2026-12-19",
-  "release_url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-bugreporter/v58.0.0.0",
+  "version": "ext-bugreporter/v58.0.0.1",
+  "updated_at": "2026-12-25",
+  "release_url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-bugreporter/v58.0.0.1",
   "downloads": []
  },
  "chidiwilliams/buzz": {
@@ -459,23 +474,23 @@
   ]
  },
  "debpalash/VoiceStudio": {
-  "version": "v0.6.2",
-  "updated_at": "2026-12-22",
-  "release_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2",
+  "version": "v0.6.3",
+  "updated_at": "2026-12-24",
+  "release_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.2/VoiceStudio-0.6.2-mac-arm64.dmg",
-    "file": "VoiceStudio-0.6.2-mac-arm64.dmg",
-    "size_mb": 186.8
+    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3/VoiceStudio-0.6.3-mac-arm64.dmg",
+    "file": "VoiceStudio-0.6.3-mac-arm64.dmg",
+    "size_mb": 187.0
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.2/VoiceStudio-0.6.2-mac-x64.dmg",
-    "file": "VoiceStudio-0.6.2-mac-x64.dmg",
-    "size_mb": 192.0
+    "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3/VoiceStudio-0.6.3-mac-x64.dmg",
+    "file": "VoiceStudio-0.6.3-mac-x64.dmg",
+    "size_mb": 192.2
    }
   ]
  },
@@ -630,30 +645,30 @@
   ]
  },
  "jgraph/drawio-desktop": {
-  "version": "v33.0.6",
-  "updated_at": "2026-12-20",
-  "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v33.0.6",
+  "version": "v33.0.9",
+  "updated_at": "2026-12-24",
+  "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v33.0.9",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-universal-33.0.6.dmg",
-    "file": "draw.io-universal-33.0.6.dmg",
-    "size_mb": 248.2
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-universal-33.0.9.dmg",
+    "file": "draw.io-universal-33.0.9.dmg",
+    "size_mb": 247.5
    },
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-arm64-33.0.6.dmg",
-    "file": "draw.io-arm64-33.0.6.dmg",
-    "size_mb": 148.6
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-arm64-33.0.9.dmg",
+    "file": "draw.io-arm64-33.0.9.dmg",
+    "size_mb": 147.9
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-x64-33.0.6.dmg",
-    "file": "draw.io-x64-33.0.6.dmg",
-    "size_mb": 155.6
+    "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-x64-33.0.9.dmg",
+    "file": "draw.io-x64-33.0.9.dmg",
+    "size_mb": 154.9
    }
   ]
  },
@@ -876,16 +891,16 @@
   ]
  },
  "ollama/ollama": {
-  "version": "v0.40.25",
-  "updated_at": "2026-12-19",
-  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+  "version": "v0.40.26",
+  "updated_at": "2026-12-24",
+  "release_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/ollama/ollama/releases/download/v0.40.25/Ollama.dmg",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.26/Ollama.dmg",
     "file": "Ollama.dmg",
-    "size_mb": 228.2
+    "size_mb": 231.8
    }
   ]
  },
