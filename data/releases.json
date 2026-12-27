@@ -349,16 +349,16 @@
   ]
  },
  "altic-dev/FluidVoice": {
-  "version": "v1.6.15",
-  "updated_at": "2026-12-16",
-  "release_url": "https://github.com/altic-dev/FluidVoice/releases/tag/v1.6.15",
+  "version": "v1.6.16",
+  "updated_at": "2026-12-26",
+  "release_url": "https://github.com/altic-dev/FluidVoice/releases/tag/v1.6.16",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.15/Fluid-oss-1.6.15.dmg",
-    "file": "Fluid-oss-1.6.15.dmg",
-    "size_mb": 78.8
+    "url": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.16/Fluid-oss-1.6.16.dmg",
+    "file": "Fluid-oss-1.6.16.dmg",
+    "size_mb": 77.7
    }
   ]
  },
@@ -412,9 +412,9 @@
   ]
  },
  "browseros-ai/BrowserOS": {
-  "version": "ext-bugreporter/v58.0.0.1",
-  "updated_at": "2026-12-25",
-  "release_url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-bugreporter/v58.0.0.1",
+  "version": "ext-bugreporter/v58.0.0.2",
+  "updated_at": "2026-12-26",
+  "release_url": "https://github.com/browseros-ai/BrowserOS/releases/tag/ext-bugreporter/v58.0.0.2",
   "downloads": []
  },
  "chidiwilliams/buzz": {
@@ -584,9 +584,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v8.2.0",
-  "updated_at": "2026-12-25",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.2.0",
+  "version": "v8.3.0",
+  "updated_at": "2026-12-27",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0",
   "downloads": []
  },
  "iina/iina": {
@@ -816,9 +816,9 @@
   ]
  },
  "modelscope/FunClip": {
-  "version": "v2.2.2",
-  "updated_at": "2026-12-21",
-  "release_url": "https://github.com/modelscope/FunClip/releases/tag/v2.2.2",
+  "version": "v2.3.1",
+  "updated_at": "2026-12-27",
+  "release_url": "https://github.com/modelscope/FunClip/releases/tag/v2.3.1",
   "downloads": []
  },
  "moeru-ai/airi": {
@@ -1065,9 +1065,9 @@
   ]
  },
  "yairm210/Unciv": {
-  "version": "5.0.9",
-  "updated_at": "2026-12-23",
-  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.9",
+  "version": "5.0.10",
+  "updated_at": "2026-12-26",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.10",
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
