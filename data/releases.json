@@ -112,30 +112,30 @@
   "downloads": []
  },
  "DayuanJiang/next-ai-draw-io": {
-  "version": "v0.5.2",
-  "updated_at": "2026-11-28",
-  "release_url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2",
+  "version": "v0.5.3",
+  "updated_at": "2026-12-27",
+  "release_url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.3",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.dmg",
-    "file": "Next-AI-Draw.io-0.5.2-arm64.dmg",
-    "size_mb": 180.9
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.dmg",
+    "file": "Next-AI-Draw.io-0.5.3-arm64.dmg",
+    "size_mb": 177.9
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.dmg",
-    "file": "Next-AI-Draw.io-0.5.2.dmg",
-    "size_mb": 187.4
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.dmg",
+    "file": "Next-AI-Draw.io-0.5.3.dmg",
+    "size_mb": 184.9
    }
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.25",
-  "updated_at": "2026-12-24",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.25",
+  "version": "v26.12.27",
+  "updated_at": "2026-12-27",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.27",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -528,16 +528,16 @@
   "downloads": []
  },
  "exelban/stats": {
-  "version": "v3.1.5",
-  "updated_at": "2026-12-20",
-  "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.5",
+  "version": "v3.1.6",
+  "updated_at": "2026-12-27",
+  "release_url": "https://github.com/exelban/stats/releases/tag/v3.1.6",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg",
+    "url": "https://github.com/exelban/stats/releases/download/v3.1.6/Stats.dmg",
     "file": "Stats.dmg",
-    "size_mb": 8.5
+    "size_mb": 8.6
    }
   ]
  },
@@ -1065,9 +1065,9 @@
   ]
  },
  "yairm210/Unciv": {
-  "version": "5.0.10",
-  "updated_at": "2026-12-26",
-  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.10",
+  "version": "5.0.10-patch1",
+  "updated_at": "2026-12-27",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.10-patch1",
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
