@@ -70,3 +70,49 @@
 - [HandBrake](https://easyopenhub.com/en/handbrake/): Shrink and convert any video into a phone-friendly MP4 on your Mac, with no subscription. Replaces Permute, Wondershare UniConverter.
 - [MonitorControl](https://easyopenhub.com/en/monitorcontrol/): Change your external monitor's brightness and volume with the Mac keyboard keys, no paid app needed. Replaces Lunar, DisplayBuddy.
 - [LinearMouse](https://easyopenhub.com/en/linearmouse/): Fix mouse scrolling and speed on a Mac and set each mouse button, without a paid driver. Replaces SteerMouse, USB Overdrive.
+
+## Alternatives to paid apps
+- [Best no-subscription 1Password alternatives](https://easyopenhub.com/en/alternatives/1password/): KeePassXC
+- [Best no-subscription Adobe Acrobat alternatives](https://easyopenhub.com/en/alternatives/adobe-acrobat/): BentoPDF, Stirling PDF
+- [Best no-subscription Adobe Audition alternatives](https://easyopenhub.com/en/alternatives/adobe-audition/): Audacity
+- [Best no-subscription Adobe Firefly alternatives](https://easyopenhub.com/en/alternatives/adobe-firefly/): ComfyUI, Invoke
+- [Best no-subscription Adobe Illustrator alternatives](https://easyopenhub.com/en/alternatives/adobe-illustrator/): Inkscape
+- [Best no-subscription Adobe Lightroom alternatives](https://easyopenhub.com/en/alternatives/adobe-lightroom/): darktable
+- [Best no-subscription Adobe Photoshop alternatives](https://easyopenhub.com/en/alternatives/adobe-photoshop/): GIMP, Krita, Generative AI for Krita
+- [Best no-subscription Camtasia alternatives](https://easyopenhub.com/en/alternatives/camtasia/): OBS Studio
+- [Best no-subscription Canva alternatives](https://easyopenhub.com/en/alternatives/canva/): Reactive Resume, Magic Resume
+- [Best no-subscription CapCut alternatives](https://easyopenhub.com/en/alternatives/capcut/): OpenReel Video, Kdenlive, OpenMotion, OpenCut
+- [Best no-subscription ChatGPT Plus alternatives](https://easyopenhub.com/en/alternatives/chatgpt-plus/): Jan, Ollama, Cherry Studio, AnythingLLM, Noi, Open WebUI, NextChat, TextGen
+- [Best no-subscription Claude Pro alternatives](https://easyopenhub.com/en/alternatives/claude-pro/): Jan, NextChat
+- [Best no-subscription CleanShot X alternatives](https://easyopenhub.com/en/alternatives/cleanshot-x/): Flameshot, Kap
+- [Best no-subscription Descript alternatives](https://easyopenhub.com/en/alternatives/descript/): Voicebox, Palmier Pro, FunClip
+- [Best no-subscription Dropbox alternatives](https://easyopenhub.com/en/alternatives/dropbox/): Syncthing
+- [Best no-subscription ElevenLabs alternatives](https://easyopenhub.com/en/alternatives/elevenlabs/): Voicebox, VoiceStudio, Abogen, GPT-SoVITS
+- [Best no-subscription Evernote alternatives](https://easyopenhub.com/en/alternatives/evernote/): Joplin
+- [Best no-subscription Excel alternatives](https://easyopenhub.com/en/alternatives/excel/): LibreOffice, ONLYOFFICE Desktop Editors
+- [Best no-subscription Final Cut Pro alternatives](https://easyopenhub.com/en/alternatives/final-cut-pro/): Kdenlive, Shotcut, Palmier Pro
+- [Best no-subscription Gamma alternatives](https://easyopenhub.com/en/alternatives/gamma/): Banana Slides, PPT Master
+- [Best no-subscription Granola alternatives](https://easyopenhub.com/en/alternatives/granola/): anarlog
+- [Best no-subscription Loom alternatives](https://easyopenhub.com/en/alternatives/loom/): Cap, OBS Studio, Kap
+- [Best no-subscription Lucidchart alternatives](https://easyopenhub.com/en/alternatives/lucidchart/): draw.io Desktop, Excalidraw, Next AI Draw.io
+- [Best no-subscription MacWhisper Pro alternatives](https://easyopenhub.com/en/alternatives/macwhisper-pro/): Buzz
+- [Best no-subscription Magnet alternatives](https://easyopenhub.com/en/alternatives/magnet/): Rectangle
+- [Best no-subscription Microsoft 365 alternatives](https://easyopenhub.com/en/alternatives/microsoft-365/): LibreOffice, ONLYOFFICE Desktop Editors
+- [Best no-subscription Microsoft Copilot alternatives](https://easyopenhub.com/en/alternatives/microsoft-copilot/): PPT Master, LobsterAI
+- [Best no-subscription Microsoft Word alternatives](https://easyopenhub.com/en/alternatives/microsoft-word/): LibreOffice, ONLYOFFICE Desktop Editors
+- [Best no-subscription Midjourney alternatives](https://easyopenhub.com/en/alternatives/midjourney/): ComfyUI, Stability Matrix, Diffusion Bee, Invoke
+- [Best no-subscription Miro alternatives](https://easyopenhub.com/en/alternatives/miro/): Excalidraw, Next AI Draw.io
+- [Best no-subscription NotebookLM alternatives](https://easyopenhub.com/en/alternatives/notebooklm/): AnythingLLM, SurfSense
+- [Best no-subscription Notion alternatives](https://easyopenhub.com/en/alternatives/notion/): AppFlowy, Joplin
+- [Best no-subscription Otter.ai alternatives](https://easyopenhub.com/en/alternatives/otter-ai/): Buzz, OpenWhispr, Meetily, anarlog
+- [Best no-subscription Paste alternatives](https://easyopenhub.com/en/alternatives/paste/): Maccy
+- [Best no-subscription Permute alternatives](https://easyopenhub.com/en/alternatives/permute/): Gifski, Filee, HandBrake
+- [Best no-subscription Premiere Pro alternatives](https://easyopenhub.com/en/alternatives/premiere-pro/): OpenReel Video, Kdenlive, Shotcut
+- [Best no-subscription Screen Studio alternatives](https://easyopenhub.com/en/alternatives/screen-studio/): Cap, Kap
+- [Best no-subscription Smallpdf alternatives](https://easyopenhub.com/en/alternatives/smallpdf/): BentoPDF, Stirling PDF
+- [Best no-subscription Snagit alternatives](https://easyopenhub.com/en/alternatives/snagit/): Flameshot, ShareX
+- [Best no-subscription Speechify alternatives](https://easyopenhub.com/en/alternatives/speechify/): Abogen, ebook2audiobook
+- [Best no-subscription Superwhisper alternatives](https://easyopenhub.com/en/alternatives/superwhisper/): Handy, FluidVoice
+- [Best no-subscription TeamViewer alternatives](https://easyopenhub.com/en/alternatives/teamviewer/): RustDesk
+- [Best no-subscription Wispr Flow alternatives](https://easyopenhub.com/en/alternatives/wispr-flow/): Handy, OpenWhispr, FluidVoice
+- [Best no-subscription iStat Menus alternatives](https://easyopenhub.com/en/alternatives/istat-menus/): Stats

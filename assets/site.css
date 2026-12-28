@@ -45,3 +45,5 @@ details{margin-top:8px;font-size:15px}summary{cursor:pointer;color:var(--accent)
 code{background:var(--soft);border-radius:5px;padding:1px 5px;font-size:.9em}
 .foot{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;padding-bottom:40px;font-size:14px;color:var(--muted)}.foot b{color:var(--text);font-weight:500}
 @media (max-width:600px){nav{gap:10px;font-size:13px;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}.bar{padding:6px 16px}.theme{width:26px;height:26px}.hero{padding:40px 0 18px}.grid{grid-template-columns:1fr}.tools{top:0;position:static}}
+table.cmp{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+table.cmp th,table.cmp td{border:1px solid var(--line,#ddd);padding:.45rem .6rem;text-align:left;vertical-align:top}

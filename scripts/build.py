@@ -182,13 +182,32 @@ def item_page(a, L):
     else:
         dl = f'<div class="dl" id="download"><p class="muted">{t["notmac"]} {E(", ".join(a["platforms"]))}</p><div class="acts">{dl_buttons(a, L)}</div><p class="meta">{meta_line(a, L)}</p></div>'
     more = "".join(f'<a href="/{L}/alternatives/{aslug(x)}/">{E(t["more_alt"].format(a=x))} →</a> ' for x in alts(a) if x in ALTP)
+    # vs-paid-app comparison + same-group internal links (2026-12-27 SEO fix: item pages were thin templates)
+    vs = ""
+    if alts(a):
+        x = alts(a)[0]
+        if L == "en":
+            vs = (f'<section><h2>{E(a["name"])} vs {E(x)}</h2><table class="cmp"><tr><th></th><th>{E(a["name"])}</th><th>{E(x)}</th></tr>'
+                  f'<tr><td>Price</td><td>Free, open source{(" (" + E(a["license"]) + ")") if a.get("license") not in (None, "NOASSERTION", "Other") else ""}</td><td>Paid subscription</td></tr>'
+                  f'<tr><td>Your data</td><td>Runs on your own computer</td><td>Depends on their cloud and terms</td></tr>'
+                  f'<tr><td>Download</td><td>Official release, linked above</td><td>Vendor site / app store</td></tr></table>'
+                  f'<p>{E(c.get("for") or "")}</p></section>')
+        else:
+            vs = (f'<section><h2>{E(a["name"])} 和 {E(x)} 怎么选</h2><table class="cmp"><tr><th></th><th>{E(a["name"])}</th><th>{E(x)}</th></tr>'
+                  f'<tr><td>价格</td><td>免费开源</td><td>付费订阅</td></tr><tr><td>数据</td><td>装在自己电脑上</td><td>看对方云端和条款</td></tr></table>'
+                  f'<p>{E(c.get("for") or "")}</p></section>')
+    rel = [b for b in PRI if b["slug"] != a["slug"] and b.get("group") == a.get("group")][:4]
+    rel_html = ""
+    if rel:
+        rel_html = (f'<section><h2>{"Related open-source Mac apps" if L == "en" else "同类开源软件"}</h2><ul class="more">'
+                    + "".join(f'<li><a href="/{L}/{b["slug"]}/">{E(b["name"])}</a> <span class="muted">— {E(pitch(b, L))}</span></li>' for b in rel) + "</ul></section>")
     body = (f'<article class="item"><p class="crumb"><a href="{t["home"]}">EasyOpenHub</a> / {E(a["name"])}</p><h1>{E(a["name"])}</h1>'
             f'<p class="lede">{E(pitch(a, L))}</p>{tags(a, L)}{dl}{media}'
             + sec(t["what"], f"<p>{E(c.get('what'))}</p>" if c.get("what") else "")
             + sec(t["good"], f"<p>{E(c.get('for'))}</p>" if c.get("for") else "")
             + sec(t["skip"], f"<p>{E(c.get('skip'))}</p>" if c.get("skip") else "")
             + sec(t["steps"], steps) + sec(t["note"], f"<p>{E(c.get('note'))}</p>" if c.get("note") else "")
-            + sec(t["faq"], faq) + (f'<p class="more">{more}</p>' if more else "") + f'</article>{indie(L, "item")}')
+            + vs + sec(t["faq"], faq) + (f'<p class="more">{more}</p>' if more else "") + rel_html + f'</article>{indie(L, "item")}')
     osn = {"Windows": "Windows", "macOS": "macOS", "Linux": "Linux", "Android": "Android", "iOS": "iOS", "Web": "Web browser"}
     r = rel_of(a)
     ld = [{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": a["name"], "description": pitch(a, L),
@@ -200,7 +219,8 @@ def item_page(a, L):
            **({"sameAs": f"https://github.com/{a['repo']}"} if a.get("repo") else {})}]
     if c.get("faq"):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in c["faq"]]})
-    return p, page(L, seo_title(a, L), seo_desc(a, L), p, body, op, noindex=a["status"] == "retired", ld=ld, og_img=a.get("shot"))
+    # 2026-12-27: focus index on en priority picks; keep/zh item pages stay live but noindex (thin duplicates ate crawl budget: 226 crawled-not-indexed)
+    return p, page(L, seo_title(a, L), seo_desc(a, L), p, body, op, noindex=a["status"] != "priority" or L == "zh", ld=ld, og_img=a.get("shot"))
 
 # ---------- alternatives ----------
 by = collections.defaultdict(list)
@@ -222,8 +242,36 @@ def alt_page(L, x, lst):
         desc = f"不想再为 {x} 每月付费？这 {n} 个开源软件能做同样的事，附中文说明和官方下载直链。"
         intro = f"不想再为 {x} 每月付费？下面的开源软件能做同样的事，装在自己电脑上，不用订阅。所有下载都直连作者官方发布。"
     cards = "".join(card(a, L) for a in lst)
-    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h, "itemListElement": [{"@type": "ListItem", "position": k + 1, "url": f"{BASE}/{L}/{a['slug']}/", "name": a["name"]} for k, a in enumerate(lst)]}]
-    body = f'<p class="crumb"><a href="/{L}/alternatives/">{T[L]["nav"][1][0]}</a> / {E(x)}</p><h1>{E(h)}</h1><p class="lede">{E(intro)}</p><div class="grid">{cards}</div>{indie(L, "item")}'
+    # comparison table + verdict + FAQ (2026-12-27: alt pages were card-only thin pages)
+    top = lst[0]
+    def row(a):
+        r = rel_of(a)
+        return (f'<tr><td><a href="/{L}/{a["slug"]}/">{E(a["name"])}</a></td><td>{E(pitch(a, L))}</td>'
+                f'<td>{"Mac" if is_mac(a) else E(", ".join(a["platforms"][:3]))}</td>'
+                f'<td>{E(a["license"]) if a.get("license") not in (None, "NOASSERTION", "Other") else "Open source"}</td>'
+                f'<td>{E(r.get("version") or "—")}</td></tr>')
+    if L == "en":
+        tbl = (f'<section><h2>{E(x)} alternatives compared</h2><table class="cmp"><tr><th>App</th><th>What it does</th><th>Platform</th><th>License</th><th>Latest version</th></tr>'
+               + "".join(row(a) for a in lst) + "</table>"
+               f'<p><b>Start with {E(top["name"])}.</b> {E(top["en"].get("for") or pitch(top, L))} '
+               f'Every app here is free and open source, so the real cost of trying one is the download. '
+               f'What you give up versus {E(x)} is polish and support: {E(top["en"].get("skip") or "check each app page for its limits.")}</p></section>')
+        faqs = [(f"What is the best free alternative to {x}?", f"{top['name']} is our first pick: {pitch(top, L)} It is free, open source, and the download links straight to the developer's official release."),
+                (f"Are these {x} alternatives really free?", "Yes. They are open-source apps with no subscription. We link only to each developer's official download and never host or modify files."),
+                (f"Will my data stay on my Mac?", f"That is the point of this list: these apps run on your own computer instead of a vendor cloud. Check each app page for its specifics before switching from {x}.")]
+    else:
+        tbl = (f'<section><h2>{E(x)} 平替对比</h2><table class="cmp"><tr><th>软件</th><th>能干嘛</th><th>平台</th><th>协议</th><th>最新版</th></tr>'
+               + "".join(row(a) for a in lst) + "</table>"
+               f'<p><b>先试 {E(top["name"])}。</b>{E(top["zh"].get("for") or pitch(top, L))}这里每个都是免费开源，试错成本就是一次下载。'
+               f'和 {E(x)} 比，放弃的是精致度和售后：{E(top["zh"].get("skip") or "具体看每个软件页的提醒。")}</p></section>')
+        faqs = [(f"{x} 最好的免费平替是哪个？", f"首选 {top['name']}：{pitch(top, L)}免费开源，下载直连作者官方发布。"),
+                (f"这些 {x} 平替真的免费吗？", "是的，开源软件、不用订阅。本站只链作者官方下载，不托管不修改。"),
+                ("数据会留在自己电脑上吗？", f"这正是这份名单的意义：装在自己电脑上跑，不进厂商云端。从 {x} 换之前看每个软件页的具体说明。")]
+    faq_html = ('<section><h2>' + ("Questions" if L == "en" else "常见问题") + "</h2>"
+                + "".join(f"<details><summary>{E(q)}</summary><p>{E(ans)}</p></details>" for q, ans in faqs) + "</section>")
+    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h, "itemListElement": [{"@type": "ListItem", "position": k + 1, "url": f"{BASE}/{L}/{a['slug']}/", "name": a["name"]} for k, a in enumerate(lst)]},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in faqs]}]
+    body = f'<p class="crumb"><a href="/{L}/alternatives/">{T[L]["nav"][1][0]}</a> / {E(x)}</p><h1>{E(h)}</h1><p class="lede">{E(intro)}</p>{tbl}<div class="grid">{cards}</div>{faq_html}{indie(L, "item")}'
     return p, page(L, title, desc, p, body, op, ld=ld)
 
 def alt_hub(L):
@@ -311,7 +359,7 @@ def main():
             p, h = alt_page(L, x, lst); write(p, h); urls.append(p)
         for a in APPS:
             p, h = item_page(a, L); write(p, h)
-            if a["status"] != "retired": urls.append(p)
+            if L == "en" and a["status"] == "priority": urls.append(p)
     # old URLs that no longer exist (e.g. dropped alternatives pages) -> redirect instead of 404
     old = D("scripts", "content", "old_sitemap.xml")
     made = set(urls) | {f"/{L}/{a['slug']}/" for a in APPS for L in ("en", "zh")}
@@ -325,11 +373,15 @@ def main():
     nf = page("en", "Page not found | EasyOpenHub", "Page not found.", "/404.html", '<h1>Page not found</h1><p class="lede">That page moved. <a href="/">Browse the Mac apps</a> or <a href="/en/alternatives/">find an alternative to a paid app</a>.</p>')
     open(D("404.html"), "w").write(nf)
     open(D("sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                     + "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in dict.fromkeys(urls)) + "</urlset>\n")
-    open(D("robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+                                     + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in dict.fromkeys(urls)) + "</urlset>\n")
+    open(D("robots.txt"), "w").write("User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in
+        ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "CCBot"))
+        + f"Sitemap: {BASE}/sitemap.xml\n")
     open(D("llms.txt"), "w").write("# EasyOpenHub\n\n> Curated, local-first open-source Mac apps that replace paid subscriptions, each with a direct link to the developer's official .dmg (Apple Silicon / Intel / Universal), explained in plain English.\n\n"
         "- [About & security](" + BASE + "/en/about/)\n- [Install guide](" + BASE + "/en/guide/)\n- [Alternatives to paid apps](" + BASE + "/en/alternatives/)\n\n## Mac apps\n"
-        + "".join(f"- [{a['name']}]({BASE}/en/{a['slug']}/): {pitch(a, 'en')}" + (f" Replaces {', '.join(alts(a))}." if alts(a) else "") + "\n" for a in PRI))
+        + "".join(f"- [{a['name']}]({BASE}/en/{a['slug']}/): {pitch(a, 'en')}" + (f" Replaces {', '.join(alts(a))}." if alts(a) else "") + "\n" for a in PRI)
+        + "\n## Alternatives to paid apps\n"
+        + "".join(f"- [Best no-subscription {x} alternatives]({BASE}/en/alternatives/{aslug(x)}/): {', '.join(a['name'] for a in sorted(v, key=order_key))}\n" for x, v in sorted(ALTP.items())))
     open(D("CNAME"), "w").write(DOMAIN + "\n"); open(D(".nojekyll"), "w").write("")
     if os.path.exists(D("logo.svg")): shutil.copy(D("logo.svg"), D("favicon.svg"))
     print(f"built {len(urls)} indexed pages: {len(PRI)} priority, {len(KEEP)} keep, {len(APPS) - len(LIVE)} retired (noindex), {len(ALTP)} alternatives pages")
