@@ -133,9 +133,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.27",
-  "updated_at": "2026-12-27",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.27",
+  "version": "v26.12.28",
+  "updated_at": "2026-12-28",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.28",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -673,9 +673,9 @@
   ]
  },
  "jianchang512/pyvideotrans": {
-  "version": "v4.21",
-  "updated_at": "2026-12-14",
-  "release_url": "https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21",
+  "version": "v4.22",
+  "updated_at": "2026-12-28",
+  "release_url": "https://github.com/jianchang512/pyvideotrans/releases/tag/v4.22",
   "downloads": []
  },
  "jordanbaird/Ice": {
@@ -1065,22 +1065,22 @@
   ]
  },
  "yairm210/Unciv": {
-  "version": "5.0.10-patch1",
-  "updated_at": "2026-12-27",
-  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.10-patch1",
+  "version": "5.0.11",
+  "updated_at": "2026-12-28",
+  "release_url": "https://github.com/yairm210/Unciv/releases/tag/5.0.11",
   "downloads": []
  },
  "zhouxiaoka/autoclip": {
-  "version": "v1.8.3",
-  "updated_at": "2026-12-25",
-  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3",
+  "version": "v1.8.4",
+  "updated_at": "2026-12-28",
+  "release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.4",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.3/AutoClip.Desktop_1.8.3_aarch64.dmg",
-    "file": "AutoClip.Desktop_1.8.3_aarch64.dmg",
-    "size_mb": 211.0
+    "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.4/AutoClip.Desktop_1.8.4_aarch64.dmg",
+    "file": "AutoClip.Desktop_1.8.4_aarch64.dmg",
+    "size_mb": 211.1
    }
   ]
  },
