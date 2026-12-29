@@ -1,0 +1,50 @@
+EP45 Durant / Nike / LeBron — footage pack (grabbed 2026-12-29 on the Mac)
+All clips: 1280x720 h264 aac, 30 fps. Times below are seconds. "src" = time in the source YouTube video, "clip" = time inside the file in this pack.
+Timestamps were checked with whisper on the cut clips; accurate to about ±1 s.
+
+== Quotes ==
+kd_postgame.mp4  — src https://www.youtube.com/watch?v=3z_frX4AoRw (Chaz NBA, upload 2026-12-24; KD locker-room scrum after Rockets 124-97 win at PHI, 2026-12-23; phone footage, vertical, pillarboxed)
+  cut: src 25–65
+  "I mean, what else am I going to wear? I'm KD. I'm gonna wear KDs."  src 41–46  -> clip 16–21 (the "I'm KD..." words: clip 18–21 / src 43–46)
+  also: "I love Nike... part of what I do, my ecosystem... look forward to continuing that relationship"  clip 3–12 (src 28–37)
+  also: "Like I said, I grew up on Nike. I love them to the core."  clip 32–36 (src 57–61)
+  same answer, 720p alt source: https://www.youtube.com/watch?v=geeiA-Xqf9s  "I'm KD, I'm going to wear KDs" at src 45–49
+
+kd_heart.mp4  — src https://www.youtube.com/watch?v=3z_frX4AoRw, cut src 0–30 (same 12/23 postgame scrum — the "heart" line is from the same media session)
+  "There's a lot of misinformation going on. But my heart is with Nike all the time. I grew up on that."  clip 5–15; "my heart is with Nike" = clip 10–13 (src 10–13)
+
+lebron_statement.mp4  — src https://www.youtube.com/watch?v=3z_frX4AoRw, cut src 108–147
+  LeBron did NOT say "nothing is changing with Nike and me" on camera: it was a social-media post (Dec 23, during the HOU-PHI game). This clip is the on-screen card of his post over a photo of him in a PHI jersey (KD's KD19 shoes + kids at clip 0–10).
+  Text of post (read out in source ~src 125–147): "Just so there is no confusion, nothing is changing with Nike and me. I, along with partners, invested in a new league... my partners at Nike raised concerns... I told my team I needed to sell my equity. Nike has been with me since day one..."
+
+lebron_postgame_1225.mp4  — src https://www.youtube.com/watch?v=hEqDahHANbY (NBA, LeBron Christmas history, 76ers at Lakers 2026-12-25), cut src 195–255
+  On-camera LeBron (ESPN court-side interview with Malika Andrews, front-facing). Not about Nike — about the win / returning to LA / playing Bronny. Use as on-camera B-roll under the statement.
+  (Checked NBC Sports Philadelphia c89Whg2m208 and Sporting Tribune eGWJcsHyfKE 12/25 pressers with whisper: no Nike/Futures question in either.)
+
+== Highlights (~30 s each) ==
+kd_hl1.mp4  src https://www.youtube.com/watch?v=o66uWk2PSsM  0–30   (Houston Rockets: KD 26 pts vs 76ers, 2026-12-23; close-up at clip ~16)
+kd_hl2.mp4  src https://www.youtube.com/watch?v=o66uWk2PSsM  60–90  (same game; close-up at clip ~17)
+kd_hl3.mp4  src https://www.youtube.com/watch?v=jQVdiAgJO68  0–30   (Houston Rockets: KD 33 pts vs Clippers, upload 2026-12-11)
+lebron_hl1.mp4  src https://www.youtube.com/watch?v=hEqDahHANbY  0–30    (76ers at Lakers, Christmas 2026)
+lebron_hl2.mp4  src https://www.youtube.com/watch?v=hEqDahHANbY  55–85
+lebron_hl3.mp4  src https://www.youtube.com/watch?v=hEqDahHANbY  120–150
+
+== Face stills (full 1920x1080 PNG frames) ==
+kd_face_1.png https://www.youtube.com/watch?v=o66uWk2PSsM t=16.5s
+kd_face_2.png https://www.youtube.com/watch?v=o66uWk2PSsM t=77.5s
+kd_face_3.png https://www.youtube.com/watch?v=o66uWk2PSsM t=96s
+kd_face_4.png https://www.youtube.com/watch?v=3z_frX4AoRw t=63s
+kd_face_5.png https://www.youtube.com/watch?v=3z_frX4AoRw t=21s
+kd_face_6.png https://www.youtube.com/watch?v=3z_frX4AoRw t=48s
+kd_face_7.png https://www.youtube.com/watch?v=3z_frX4AoRw t=51s
+kd_face_8.png https://www.youtube.com/watch?v=3z_frX4AoRw t=54s
+lebron_face_1.png https://www.youtube.com/watch?v=hEqDahHANbY t=205s
+lebron_face_2.png https://www.youtube.com/watch?v=hEqDahHANbY t=210s
+lebron_face_3.png https://www.youtube.com/watch?v=hEqDahHANbY t=213s
+lebron_face_4.png https://www.youtube.com/watch?v=hEqDahHANbY t=225s
+lebron_face_5.png https://www.youtube.com/watch?v=hEqDahHANbY t=246s
+lebron_face_6.png https://www.youtube.com/watch?v=hEqDahHANbY t=249s
+lebron_face_7.png https://www.youtube.com/watch?v=hEqDahHANbY t=250.5s
+lebron_face_8.png https://www.youtube.com/watch?v=hEqDahHANbY t=285s
+Notes on faces: kd_face_1–3 = game close-ups (serious/intense, Rockets jersey; 1 and 3 best). kd_face_4,6,7,8 = postgame scrum, front-facing, serious/hurt (4 = eyes up, wide-eyed). kd_face_5 = side-eye at camera, lower-res phone shot.
+lebron_face_1–4 = talking/confident; 5–8 = smiling/laughing (6 and 8 best). All LeBron frames are ESPN interview, 76ers black top.
