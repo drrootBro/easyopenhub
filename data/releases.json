@@ -6,9 +6,9 @@
   "downloads": []
  },
  "Acly/krita-ai-diffusion": {
-  "version": "v2.0.1",
-  "updated_at": "2026-12-13",
-  "release_url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v2.0.1",
+  "version": "v2.1.0",
+  "updated_at": "2026-12-29",
+  "release_url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v2.1.0",
   "downloads": []
  },
  "Anionex/banana-slides": {
@@ -391,22 +391,22 @@
   ]
  },
  "ayangweb/BongoCat": {
-  "version": "v2.4.1",
-  "updated_at": "2026-10-28",
-  "release_url": "https://github.com/ayangweb/BongoCat/releases/tag/v2.4.1",
+  "version": "v2.4.2",
+  "updated_at": "2026-12-29",
+  "release_url": "https://github.com/ayangweb/BongoCat/releases/tag/v2.4.2",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.1/BongoCat-2.4.1-aarch64.dmg",
-    "file": "BongoCat-2.4.1-aarch64.dmg",
-    "size_mb": 10.9
+    "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.2/BongoCat-2.4.2-aarch64.dmg",
+    "file": "BongoCat-2.4.2-aarch64.dmg",
+    "size_mb": 10.6
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.1/BongoCat-2.4.1-x64.dmg",
-    "file": "BongoCat-2.4.1-x64.dmg",
+    "url": "https://github.com/ayangweb/BongoCat/releases/download/v2.4.2/BongoCat-2.4.2-x64.dmg",
+    "file": "BongoCat-2.4.2-x64.dmg",
     "size_mb": 12.6
    }
   ]
@@ -584,9 +584,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v8.3.0",
-  "updated_at": "2026-12-27",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0",
+  "version": "v8.4.0",
+  "updated_at": "2026-12-30",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.4.0",
   "downloads": []
  },
  "iina/iina": {
@@ -822,23 +822,23 @@
   "downloads": []
  },
  "moeru-ai/airi": {
-  "version": "v0.16.2",
-  "updated_at": "2026-12-15",
-  "release_url": "https://github.com/moeru-ai/airi/releases/tag/v0.16.2",
+  "version": "v0.17.2",
+  "updated_at": "2026-12-29",
+  "release_url": "https://github.com/moeru-ai/airi/releases/tag/v0.17.2",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2-darwin-arm64.dmg",
-    "file": "AIRI-0.16.2-darwin-arm64.dmg",
-    "size_mb": 579.3
+    "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-darwin-arm64.dmg",
+    "file": "AIRI-0.17.2-darwin-arm64.dmg",
+    "size_mb": 564.3
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.2/AIRI-0.16.2-darwin-x64.dmg",
-    "file": "AIRI-0.16.2-darwin-x64.dmg",
-    "size_mb": 587.7
+    "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-darwin-x64.dmg",
+    "file": "AIRI-0.17.2-darwin-x64.dmg",
+    "size_mb": 591.7
    }
   ]
  },
@@ -870,23 +870,23 @@
   "downloads": []
  },
  "obsproject/obs-studio": {
-  "version": "33.0.3",
-  "updated_at": "2026-11-22",
-  "release_url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.3",
+  "version": "33.1.0",
+  "updated_at": "2026-12-29",
+  "release_url": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0",
   "downloads": [
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg",
-    "file": "OBS-Studio-33.0.3-macOS-Apple.dmg",
-    "size_mb": 199.9
+    "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple.dmg",
+    "file": "OBS-Studio-33.1.0-macOS-Apple.dmg",
+    "size_mb": 200.0
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg",
-    "file": "OBS-Studio-33.0.3-macOS-Intel.dmg",
-    "size_mb": 211.5
+    "url": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel.dmg",
+    "file": "OBS-Studio-33.1.0-macOS-Intel.dmg",
+    "size_mb": 211.7
    }
   ]
  },
