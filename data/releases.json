@@ -133,9 +133,9 @@
   ]
  },
  "DrewThomasson/ebook2audiobook": {
-  "version": "v26.12.28",
-  "updated_at": "2026-12-28",
-  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.28",
+  "version": "v26.12.30",
+  "updated_at": "2026-12-30",
+  "release_url": "https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.30",
   "downloads": []
  },
  "GNOME/gimp": {
@@ -584,9 +584,9 @@
   ]
  },
  "hugohe3/ppt-master": {
-  "version": "v8.4.0",
+  "version": "v8.4.1",
   "updated_at": "2026-12-30",
-  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.4.0",
+  "release_url": "https://github.com/hugohe3/ppt-master/releases/tag/v8.4.1",
   "downloads": []
  },
  "iina/iina": {
@@ -984,30 +984,30 @@
   "downloads": []
  },
  "super-productivity/super-productivity": {
-  "version": "v20.4.0",
-  "updated_at": "2026-12-18",
-  "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0",
+  "version": "v21.0.0",
+  "updated_at": "2026-12-30",
+  "release_url": "https://github.com/super-productivity/super-productivity/releases/tag/v21.0.0",
   "downloads": [
    {
     "arch": "universal",
     "label": "Download for Mac (Universal)",
-    "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-universal.dmg",
+    "url": "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/superProductivity-universal.dmg",
     "file": "superProductivity-universal.dmg",
-    "size_mb": 238.6
+    "size_mb": 239.0
    },
    {
     "arch": "apple_silicon",
     "label": "Download for Apple Silicon (M1–M4)",
-    "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-arm64.dmg",
+    "url": "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/superProductivity-arm64.dmg",
     "file": "superProductivity-arm64.dmg",
-    "size_mb": 141.7
+    "size_mb": 142.1
    },
    {
     "arch": "intel",
     "label": "Download for Intel Mac",
-    "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-x64.dmg",
+    "url": "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/superProductivity-x64.dmg",
     "file": "superProductivity-x64.dmg",
-    "size_mb": 146.8
+    "size_mb": 147.1
    }
   ]
  },
