@@ -1,0 +1,31 @@
+#46 Musk / SpaceX engineers trained Grok on Claude — footage pack (grabbed 2026-12-31)
+
+dealbook_anthropic.mp4  (1920x1080, h264 crf20 / aac 192k, 3:13)
+  Source: NYT DealBook Summit 2026, Musk interview — https://www.youtube.com/watch?v=zWeT91uH7LI
+  Clip ORIGINAL START = 43:00 (2580 s), end = 46:13 (2773 s). Anthropic talk ≈ 43:20–45:53, padded 20 s each side.
+  On screen: Musk on remote video call (orange curtains, hotel room); some split-screen shots with Andrew Ross Sorkin.
+  Key lines (clip-relative time → original time):
+    0:33  (43:33) Sorkin: "...especially this evening as Anthropic is..." (question about Anthropic / neo-clouds)
+    0:49  (43:49) Musk: "by the way, before we rented them [compute]..."
+    1:02  (44:02) Musk: "...at Anthropic set off my evil detector..."
+    2:11  (45:11) Musk: "...would like an incremental 10 gigawatts..."
+    2:51  (45:51) Musk: "...great AI. Opus and Fable are great product."
+    after 2:53 the interview moves on (Sorkin's "philosophical questions" / "storm" segment).
+dealbook_anthropic.vtt  English auto-subs for the clip window, de-duplicated, times RELATIVE to clip start (add 43:00 for original).
+
+musk_face_1..6.png  (full 1920x1080 frames from the same DealBook video)
+  1  02:56 (176 s)  big grin, eyes open, looking at camera
+  2  03:05 (185 s)  smiling mid-sentence, eyes open
+  3  09:00 (540 s)  hand on chin, eyebrows raised, side glance (skeptical/amused)
+  4  10:14 (614 s)  one eyebrow up, smirk
+  5  21:08 (1268 s) eyebrows raised, mouth open — surprised/emphatic
+  6  42:34 (2554 s) serious, slight frown, speaking (just before the Anthropic question)
+
+grok_intro.mp4  (1920x1080 h264, 15.0 s)
+  Source: "Introducing Grok 4.5: Fast, affordable intelligence" (xAI) — https://www.youtube.com/watch?v=pS6_5PNS8qs , 0:00–0:15
+  On screen: white minimal motion graphics: "Introducing Grok 4.5", "Grok 4.5 delivers frontier-level intelligence", "on real-world software and engineering tasks", "High-speed performance" bar animation, ends on Grok 4.5 chat input bar.
+
+claude_broll.mp4  (1920x1080 h264, 20.0 s, NO audio)
+  Source: Anthropic official "Your tools are now interactive in Claude" — https://www.youtube.com/watch?v=bluAmTHoEow , 0:03–0:23
+  On screen: Claude chat UI ("What's new, Jared?" greeting with Claude spark logo), prompt typed with "Opus 4.5" model picker, Figma rollout-flow diagram rendered inside Claude, Amplitude chart.
+  Alternatives if needed (not included): same video 0:48–0:54 = Claude wordmark on beige; "Introducing Claude Fable 5.1" https://www.youtube.com/watch?v=ROF2Nv_KjOM ~1:21 = ANTHROPIC logo over sky; "Let Claude handle work in your browser" https://www.youtube.com/watch?v=rBJnWMD0Pho = Claude in Chrome UI + Claude Code terminal, Claude logo ~1:30.
